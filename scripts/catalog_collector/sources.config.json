@@ -1,0 +1,50 @@
+{
+  "userAgent": "MedicalStoreCatalogBot/1.0 (+https://medicalstore.web.app; catalog research; contact: admin@medicalstore.web.app)",
+  "global": {
+    "minDelayMs": 2500,
+    "maxJitterMs": 2000,
+    "timeoutMs": 25000,
+    "retries": 2,
+    "maxConsecutiveBlocks": 3,
+    "checkpointEvery": 20
+  },
+  "sources": {
+    "dawaai": {
+      "label": "Dawaai",
+      "host": "dawaai.pk",
+      "sitemaps": ["https://dawaai.pk/sitemap.xml"],
+      "urlPatterns": ["/medicine/", "/otc/"],
+      "excludePatterns": ["-uu-", "-u-", "/brands/", "/category/", "/blog/", "/generic/", "/disease/", "/labtest"],
+      "delayMs": 3000,
+      "enabled": true
+    },
+    "servaid": {
+      "label": "Servaid",
+      "host": "www.servaid.com.pk",
+      "sitemaps": ["https://www.servaid.com.pk/sitemap.xml"],
+      "urlPatterns": ["/product/"],
+      "excludePatterns": ["/shop/", "/brand/", "/category/"],
+      "delayMs": 2500,
+      "enabled": true
+    },
+    "medlife": {
+      "label": "Medlife",
+      "host": "medlife.pk",
+      "sitemaps": ["https://medlife.pk/sitemap.xml", "https://medlife.pk/product-sitemap.xml"],
+      "urlPatterns": ["/product/"],
+      "excludePatterns": ["/product-category/", "/shop/", "/brand/"],
+      "delayMs": 2500,
+      "enabled": true
+    },
+    "dvago": {
+      "label": "DVAGO",
+      "host": "www.dvago.pk",
+      "sitemaps": ["https://www.dvago.pk/sitemap.xml"],
+      "urlPatterns": ["/p/"],
+      "excludePatterns": ["/cat/", "/col/"],
+      "delayMs": 3000,
+      "enabled": false,
+      "note": "Host unreachable from this network during audit (TLS/connection reset). Re-enable when reachable."
+    }
+  }
+}

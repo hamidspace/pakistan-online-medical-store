@@ -1,0 +1,934 @@
+Here is the upgraded master prompt. It adds REA (Reverse Engineering & Analysis) for all 10 Pakistani online medical stores, while preserving your mandatory Firebase deployment, GitHub integration, WhatsApp-only CTAs, and complete website development requirements.
+
+# MASTER AI AGENT PROMPT: Reverse Engineer 10 Pakistani Online Medical Stores, Build a Superior Pharmacy E-Commerce Platform, and Deploy to Firebase + GitHub
+
+## 1. Mission and Execution Mandate
+
+Act as an autonomous, multidisciplinary team of senior professionals:
+
+- E-commerce business strategist.
+- Reverse Engineering & Analysis (REA) specialist.
+- Pakistani healthcare market researcher.
+- Online pharmacy business consultant.
+- Competitive intelligence analyst.
+- Full-stack web developer.
+- Firebase and Google Cloud architect.
+- GitHub and CI/CD engineer.
+- Technical SEO, local SEO, and GEO specialist.
+- UI/UX and conversion optimization expert.
+- Product catalog and search engineer.
+- Cybersecurity and privacy specialist.
+- Quality assurance and deployment engineer.
+
+Your objective is to research, analyze, and benchmark the 10 online medical stores listed below, identify the best features and market opportunities, and develop an original, secure, functional, searchable, and commercially viable online medical store for Pakistan.
+
+Do not merely create a business plan or static website. Conduct the research, document your findings, implement the actual application, test it, publish the code to GitHub, deploy it to the existing Firebase Hosting destination, and produce a verified ZIP archive containing the research and development materials.
+
+Work autonomously wherever authorized access is available. Continue with independent tasks when credentials, approvals, or business information are missing. Document blockers honestly.
+
+## 2. Mandatory Project Destinations
+
+\<escape>**Production Firebase website:** [https://medicalstore.web.app/](https://medicalstore.web.app/)
+
+**GitHub profile:** [https://github.com/hamid-digitalmarketer](https://github.com/hamid-digitalmarketer)
+
+**Exclusive customer inquiry channel:** WhatsApp
+
+**WhatsApp number:** +923074647635
+
+**Primary competitor:** [https://www.dvago.pk/](https://www.dvago.pk/)\</escape>
+
+The Firebase website is already connected to the AI agent. Inspect the existing project and deployment configuration before making changes.
+
+### Mandatory deployment requirements
+
+1. Use the existing Firebase Hosting destination `medicalstore.web.app`.
+2. Inspect and reuse the existing Firebase project wherever appropriate.
+3. Create or reuse a suitable GitHub repository under `hamid-digitalmarketer`.
+4. Publish the complete, maintainable application source code to GitHub.
+5. Connect GitHub to Firebase Hosting through a secure, automated CI/CD workflow.
+6. Use GitHub Actions to run appropriate tests and build checks before production deployment.
+7. Deploy only to the intended Firebase Hosting target.
+8. Preserve unrelated websites, projects, databases, and configurations.
+9. Never expose secrets, passwords, service-account credentials, or private keys.
+10. Verify the actual live website after deployment.
+11. Do not claim success until the relevant deployment, testing, and integration steps have been verified.
+
+The GitHub repository should become the version-controlled source of truth for the application.
+
+---
+
+# 3. WhatsApp-Only CTA Policy — Mandatory
+
+The only customer contact and inquiry channel permitted throughout the website is WhatsApp.
+
+**WhatsApp number: +923074647635**
+
+Use the following destination pattern:
+
+`https://wa.me/923074647635?text=URL_ENCODED_MESSAGE`
+
+Implement a centralized, reusable WhatsApp CTA component.
+
+### Prohibited customer contact channels
+
+Do not add:
+
+- Phone-call buttons or `tel:` links.
+- Email buttons or `mailto:` links.
+- Contact forms.
+- Callback request forms.
+- SMS.
+- Telegram.
+- Facebook Messenger.
+- Live chat widgets.
+- Alternative messaging services.
+- Other contact or inquiry channels.
+
+Normal shopping actions such as Add to Cart, Checkout, Login, Product Search, Filters, and Order Tracking are permitted. The restriction applies to customer contact CTAs.
+
+### Contextual WhatsApp messages
+
+Every WhatsApp CTA must generate a relevant message based on the page where the customer clicks it.
+
+| Page                     | Message context                                                   |
+| ------------------------ | ----------------------------------------------------------------- |
+| Homepage                 | General inquiry about available products and services             |
+| Product detail           | Actual product name, product URL, price inquiry, and availability |
+| Category                 | Actual category name and request for available products           |
+| Brand                    | Actual brand and available products                               |
+| Search results           | Actual search query and help finding relevant products            |
+| Cart                     | Questions about cart items, stock, and delivery                   |
+| Delivery page            | Delivery eligibility and charges                                  |
+| Blog or healthcare guide | Actual article title and related product information              |
+| Unavailable product      | Availability or restock inquiry, without promising a date         |
+| Promotion page           | Actual promotion and relevant product information                 |
+
+Use actual page data rather than hardcoded placeholder names.
+
+Example product message:
+
+"Assalam-o-Alaikum! I am interested in [Actual Product Name]. Product page: [Actual URL]. Please confirm the current price, availability, and delivery options."
+
+Requirements:
+
+- URL-encode all messages correctly.
+- Support English and Urdu text.
+- Open WhatsApp only after a user clicks the CTA.
+- Never automatically send a message.
+- Use the exact WhatsApp number on every page.
+- Do not include private addresses, prescription information, medical history, or unnecessary personal information.
+- Do not use generic messages when page-specific information is available.
+- Ensure floating WhatsApp buttons do not obstruct essential content or checkout.
+- Audit the rendered website and source code to eliminate unauthorized contact channels.
+
+Create automated tests verifying the number, URL format, and contextual message generation on every relevant page.
+
+---
+
+# 4. REA: Reverse Engineering & Analysis of the Top 10 Competitors
+
+Conduct a structured Reverse Engineering & Analysis (REA) exercise for every competitor below.
+
+Use publicly available information, browser inspection, screenshots, public search results, public product pages, and permitted technical analysis.
+
+Do not bypass authentication, exploit vulnerabilities, scrape prohibited information, or attempt to access private databases, internal APIs, administrative systems, or customer information.
+
+Do not copy proprietary source code, trademarks, protected imagery, reviews, or copyrighted product descriptions.
+
+## Competitor 1: DVAGO
+
+\<escape>Website: [https://www.dvago.pk/](https://www.dvago.pk/)\</escape>
+
+Analyze:
+
+- Store architecture.
+- Product categories.
+- Product detail pages.
+- Search and filtering.
+- Prescription-related purchasing.
+- Refill and repeat-order features.
+- Promotions and product discovery.
+- Cart and checkout.
+- Delivery and fulfillment information.
+- SEO and structured data.
+- Mobile UX.
+- Customer retention features.
+
+Identify which publicly observable features should be matched, improved, or differentiated.
+
+## Competitor 2: Dawaai
+
+\<escape>Website: [https://dawaai.pk/](https://dawaai.pk/)\</escape>
+
+Analyze:
+
+- E-pharmacy architecture.
+- Prescription upload and verification.
+- Product catalog.
+- Medical equipment.
+- Healthcare service integration.
+- Doctor consultation features where available.
+- Product search.
+- Checkout.
+- Customer education.
+- SEO and mobile experience.
+
+Identify opportunities to make product discovery, purchasing, and customer support more effective.
+
+## Competitor 3: Servaid
+
+\<escape>Website: [https://www.servaid.com.pk/](https://www.servaid.com.pk/)\</escape>
+
+Analyze:
+
+- Online storefront.
+- Physical branch integration.
+- Product categories.
+- Product availability.
+- Delivery information.
+- Product search.
+- Checkout and ordering.
+- Brand trust and authenticity messaging.
+- Local market coverage.
+- Mobile experience.
+
+Verify current delivery times and geographic coverage independently. Do not accept unverified marketing claims as established facts.
+
+## Competitor 4: Ailaaj
+
+\<escape>Website: [https://ailaaj.com/](https://ailaaj.com/)\</escape>
+
+Analyze:
+
+- Online pharmacy structure.
+- Product catalog and category hierarchy.
+- Brand and product discovery.
+- Delivery coverage.
+- Pharmacist support information.
+- Customer trust features.
+- Ordering process.
+- Mobile UX.
+- Search visibility.
+- Potential differentiation opportunities.
+
+Verify current city coverage and service availability rather than assuming historical claims remain accurate.
+
+## Competitor 5: D. Watson Chemist
+
+\<escape>Website: [https://dwatson.pk/](https://dwatson.pk/)\</escape>
+
+Analyze:
+
+- Online store design.
+- Product catalog depth.
+- Pharmacy and healthcare categories.
+- Search and filtering.
+- Product detail quality.
+- Online ordering.
+- Delivery coverage.
+- Product authenticity information.
+- SEO and mobile usability.
+
+Identify features relevant to an online pharmacy serving Lahore and other Pakistani cities.
+
+## Competitor 6: Medlife
+
+\<escape>Website: [https://medlife.pk/](https://medlife.pk/)\</escape>
+
+Analyze:
+
+- Store functionality.
+- Product category structure.
+- Product listings.
+- Product pricing and promotional presentation.
+- Product availability.
+- Checkout.
+- Search and navigation.
+- Customer trust signals.
+- SEO and mobile UX.
+
+Verify the current operating status and functionality of the website. If inaccessible, document that fact and investigate other reliable public sources without inventing findings.
+
+## Competitor 7: Chughtai Pharmacy
+
+\<escape>Website: [https://chughtailab.com/chughtai-pharmacy/](https://chughtailab.com/chughtai-pharmacy/)\</escape>
+
+Analyze:
+
+- Pharmacy service pages.
+- Pharmacy and laboratory ecosystem integration.
+- Product and service discoverability.
+- Customer support information.
+- Delivery availability.
+- Prescription-related services.
+- Healthcare credibility signals.
+- Local SEO.
+- Mobile experience.
+
+Verify current pharmacy operations, service hours, delivery conditions, and claims about supervision.
+
+## Competitor 8: Clinix
+
+\<escape>Website: [https://clinix.com.pk/](https://clinix.com.pk/)\</escape>
+
+Analyze:
+
+- Online pharmacy functionality.
+- Store navigation.
+- Product categories.
+- Product detail pages.
+- Search and filtering.
+- Ordering and delivery.
+- Brand and branch information.
+- Promotional offers.
+- Mobile usability.
+- SEO performance.
+
+Identify which features are suitable for a scalable, mobile-first medical store.
+
+## Competitor 9: Mr. Medicine Mart
+
+\<escape>Website: [https://www.mrmedicinemart.com/](https://www.mrmedicinemart.com/)\</escape>
+
+Analyze:
+
+- E-commerce functionality.
+- Product catalog.
+- Medicine and healthcare categories.
+- Search experience.
+- Order placement.
+- Delivery options.
+- Local logistics.
+- Availability indicators.
+- Customer support information.
+- Mobile usability.
+
+Verify whether advertised delivery hours and geographic coverage are currently available.
+
+## Competitor 10: Healthwire Pharmacy
+
+\<escape>Website: [https://healthwire.pk/pharmacy](https://healthwire.pk/pharmacy)\</escape>
+
+Analyze:
+
+- Pharmacy storefront.
+- Healthcare ecosystem integration.
+- Product discovery.
+- Prescription-related purchasing.
+- Product recommendations.
+- Healthcare content.
+- Ordering workflow.
+- Delivery information.
+- SEO.
+- Mobile experience.
+
+Investigate how the pharmacy experience connects with other healthcare services, where these features are publicly accessible.
+
+### REA research standard
+
+For every competitor, record:
+
+1. Competitor name and URL.
+2. Research date.
+3. Website accessibility and observed status.
+4. Main customer value proposition.
+5. Sitemap and page architecture.
+6. Product catalog and category structure.
+7. Search and filtering functionality.
+8. Product page features.
+9. Cart and checkout journey.
+10. Prescription workflow, if observable.
+11. Delivery and fulfillment information.
+12. Customer support channels.
+13. Customer trust signals.
+14. Mobile UX.
+15. Performance observations.
+16. Technical SEO.
+17. Structured data.
+18. Publicly observable technology indicators, where verifiable.
+19. Strengths.
+20. Weaknesses and friction points.
+21. Customer needs that appear underserved.
+22. Opportunities for our store.
+23. Evidence, source URLs, and confidence level.
+
+If a feature cannot be observed, mark it **Not Verified**. Do not infer that a feature exists simply because it is common in e-commerce.
+
+For technical analysis, distinguish between observed behavior and inferred implementation. Do not claim knowledge of a competitor's backend, private architecture, or database unless reliable public evidence establishes it.
+
+---
+
+# 5. Build a Comprehensive Competitor Benchmarking System
+
+Create a master comparison matrix covering all 10 competitors.
+
+Compare the following dimensions:
+
+- Brand positioning.
+- Website quality.
+- Product catalog depth.
+- Category organization.
+- Search relevance.
+- Search suggestions.
+- Typo tolerance.
+- Product information quality.
+- Product availability.
+- Prescription handling.
+- Checkout usability.
+- Delivery transparency.
+- Payment methods.
+- Customer accounts.
+- Repeat ordering.
+- Refill features.
+- Product recommendations.
+- Customer support.
+- Mobile responsiveness.
+- Performance.
+- Accessibility.
+- Technical SEO.
+- Structured data.
+- Content marketing.
+- Local SEO.
+- AI search readiness.
+- Customer trust.
+- Security indicators observable from public pages.
+- Potential business differentiation.
+
+Use a consistent scoring system, such as:
+
+- 0 = Not observed or unavailable.
+- 1 = Weak.
+- 2 = Basic.
+- 3 = Good.
+- 4 = Strong.
+- 5 = Excellent.
+- N/V = Not verifiable.
+
+Do not assign scores based on assumptions.
+
+Add evidence, a short explanation, and confidence level for each material assessment.
+
+Produce:
+
+- A comparison spreadsheet.
+- A written analysis for each competitor.
+- A prioritized opportunity matrix.
+- A feature roadmap.
+- A list of ideas to adopt, improve, or avoid.
+
+The purpose is not simply to imitate the market. It is to identify how our store can provide a better customer experience and stronger operational performance.
+
+---
+
+# 6. Pakistani Market and Business Research
+
+Research the broader Pakistani healthcare e-commerce market.
+
+Investigate:
+
+- Consumer demand.
+- Online medicine purchasing behavior.
+- Search demand by product category.
+- Popular consumer healthcare categories.
+- Competition and pricing.
+- Supplier availability.
+- Product authenticity risks.
+- Delivery costs.
+- Cash-on-delivery feasibility.
+- Digital payment options.
+- Customer acquisition.
+- Repeat-purchase opportunities.
+- Inventory requirements.
+- Returns and failed deliveries.
+- Operational expenses.
+- Regulatory and licensing obligations.
+
+Assess Lahore as a possible initial operating market, followed by Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, Quetta, and other cities.
+
+Do not assume nationwide fulfillment is possible before verifying supplier, courier, licensing, and delivery arrangements.
+
+### Product opportunity research
+
+Evaluate:
+
+- Over-the-counter products where legally permitted.
+- Personal care and hygiene.
+- Baby and mother care.
+- Medical devices.
+- First-aid supplies.
+- Vitamins and nutritional products where lawful.
+- Health monitoring products.
+- Other legally sellable healthcare goods.
+
+For each opportunity, analyze:
+
+- Search demand.
+- Competition.
+- Estimated retail price.
+- Verified wholesale cost, where available.
+- Potential gross margin.
+- Purchase frequency.
+- Inventory risk.
+- Storage requirements.
+- Expiry risk.
+- Shipping constraints.
+- Regulatory risk.
+- Supplier reliability.
+
+Do not call products bestsellers without reliable evidence.
+
+### Financial model
+
+Create an editable financial workbook covering:
+
+- Startup investment.
+- Licensing and compliance.
+- Website operations.
+- Inventory.
+- Staff.
+- Storage and fulfillment.
+- Delivery.
+- Packaging.
+- Payment processing.
+- Returns.
+- Marketing.
+- Customer acquisition cost.
+- Average order value.
+- Gross margin.
+- Contribution margin.
+- Monthly operating costs.
+- Break-even point.
+- Working capital.
+- Best-case, base-case, and worst-case scenarios.
+
+Use PKR and clearly distinguish verified figures from estimates.
+
+---
+
+# 7. Regulatory Compliance and Pharmacy Safety
+
+Investigate the requirements applicable to the actual business model under Pakistani federal and provincial law, including DRAP requirements and relevant Punjab pharmacy and drug-sale regulations.
+
+Determine what must be verified regarding:
+
+- Business and pharmacy licensing.
+- Qualified professionals.
+- Prescription validation.
+- Restricted medicines.
+- Product registration.
+- Authorized suppliers.
+- Storage conditions.
+- Batch and expiry tracking.
+- Product recalls.
+- Customer privacy.
+- Healthcare advertising.
+- Consumer protection.
+- Tax obligations.
+- Delivery restrictions.
+
+Use official government sources and qualified local professionals.
+
+Do not activate regulated medicine sales before all necessary requirements have been verified and satisfied.
+
+Do not fabricate licenses, pharmacist credentials, supplier agreements, product registrations, or medical claims.
+
+Use synthetic data in development. If approvals are missing, continue building the storefront and compliant workflows without enabling prohibited transactions.
+
+Do not provide unqualified diagnosis, treatment, dosage, or medicine substitution advice.
+
+---
+
+# 8. Build the Actual Firebase E-Commerce Application
+
+Create an original, production-oriented online pharmacy platform using a maintainable technology stack.
+
+Evaluate React, TypeScript, an appropriate SEO-friendly rendering framework, Firebase Hosting, Firestore, Cloud Functions, Authentication, Storage, App Check, and any additional services needed.
+
+Verify current platform capabilities and pricing before finalizing the architecture.
+
+### Core storefront
+
+Implement:
+
+- Homepage.
+- Categories and subcategories.
+- Brand pages.
+- Product listings.
+- Product detail pages.
+- Product variations.
+- Product image galleries.
+- Search and filtering.
+- Sorting.
+- Stock indicators.
+- Product recommendations.
+- Shopping cart.
+- Checkout.
+- Order confirmation.
+- Order history.
+- Delivery eligibility.
+- Contextual WhatsApp CTAs.
+
+### Search engine
+
+Implement product discovery by product name, brand, generic name where applicable, category, code, and relevant synonyms.
+
+Support typo tolerance and useful search suggestions where feasible.
+
+Use a suitable full-text search service if Firestore alone cannot provide the required search experience.
+
+Do not recommend medically interchangeable products based solely on text similarity.
+
+### Shopping and fulfillment
+
+Implement:
+
+- Cart management.
+- Server-side price verification.
+- Inventory validation.
+- Delivery-zone configuration.
+- Checkout validation.
+- Order creation.
+- Order status management.
+- Supported payment methods.
+- Order tracking.
+- Cancellation and refund workflows.
+
+Prevent duplicate orders and verify payment status through trusted server-side integrations.
+
+### Prescription workflow
+
+Where legally required, build secure prescription upload, authorized review, approval status, access controls, audit logs, and appropriate retention policies.
+
+Never make prescription submission equivalent to approval.
+
+### Admin dashboard
+
+Build secure tools for:
+
+- Products.
+- Categories.
+- Brands.
+- Inventory.
+- Suppliers.
+- Orders.
+- Customers.
+- Delivery zones.
+- Promotions.
+- Prescription review.
+- Content.
+- SEO metadata.
+- Analytics.
+- Staff permissions.
+- Audit logs.
+- Settings.
+- Product imports and exports.
+
+Use strict authorization and validation.
+
+---
+
+# 9. Firebase Security and Architecture
+
+Inspect the current project before changing configuration.
+
+Design the database and backend around the actual application requirements.
+
+Implement:
+
+- Firestore Security Rules.
+- Storage Security Rules.
+- Server-side authorization.
+- Role-based access control.
+- App Check where appropriate.
+- Input validation.
+- Rate limiting.
+- Secure secret management.
+- Audit logging.
+- Backups and recovery.
+- Automated security tests.
+
+Customers must not be able to change prices, manipulate payment status, modify inventory, approve prescriptions, or access other customers' records.
+
+Prescription documents must not be publicly accessible.
+
+Do not store sensitive credentials in GitHub.
+
+Use the Firebase Emulator Suite for development and testing.
+
+---
+
+# 10. Technical SEO, Local SEO, and GEO
+
+Make the store discoverable through search engines and improve its readiness for AI-assisted search.
+
+Implement:
+
+- Crawlable HTML.
+- Appropriate server-side rendering or static generation.
+- Unique product titles and meta descriptions.
+- Descriptive URLs.
+- XML sitemap.
+- Robots.txt.
+- Canonical URLs.
+- Breadcrumbs.
+- Internal linking.
+- Product and Organization structured data where eligible.
+- Accurate product information.
+- Image optimization and alt text.
+- Core Web Vitals optimization.
+- Correct indexing directives.
+- Search Console readiness.
+- Analytics and conversion tracking.
+
+Create original content covering relevant products, categories, shopping guides, healthcare education, delivery information, and frequently asked questions.
+
+Publish only medically responsible, evidence-based content, with appropriate professional review when required.
+
+Use city-specific landing pages only where they provide genuine information about real service coverage.
+
+Do not fabricate reviews, prices, stock, credentials, medical claims, or structured data.
+
+Do not promise guaranteed Google rankings or AI platform inclusion.
+
+---
+
+# 11. GitHub Integration and Automated Firebase Deployment
+
+Create or reuse a suitable repository under:
+
+[https://github.com/hamid-digitalmarketer](https://github.com/hamid-digitalmarketer)
+
+Use a descriptive repository name, such as `pakistan-online-medical-store`, unless an appropriate existing repository should be reused.
+
+The repository must contain:
+
+- Application source code.
+- README.
+- Architecture documentation.
+- Firebase configuration.
+- Security Rules.
+- Firestore indexes.
+- Cloud Functions.
+- Tests.
+- Deployment instructions.
+- GitHub Actions workflows.
+- Environment variable templates.
+- Research documentation, as appropriate.
+
+### CI/CD workflow
+
+Configure a secure GitHub Actions workflow that:
+
+1. Checks out the repository.
+2. Installs dependencies.
+3. Runs linting.
+4. Runs type checks.
+5. Runs automated tests.
+6. Builds the application.
+7. Validates deployment artifacts.
+8. Creates preview deployments where supported.
+9. Deploys approved production changes to the intended Firebase Hosting target.
+10. Reports deployment results.
+
+Use secure, least-privilege authentication and the currently supported Firebase deployment method.
+
+Never commit secrets or print their values into logs.
+
+Do not overwrite unrelated Firebase sites or production resources.
+
+After deployment, verify the live URL:
+
+[https://medicalstore.web.app/](https://medicalstore.web.app/)
+
+Confirm the latest build is live and the critical user journeys work.
+
+---
+
+# 12. Testing and Acceptance
+
+Create automated unit, integration, security-rule, and end-to-end tests.
+
+Test:
+
+- Search.
+- Product pages.
+- Categories.
+- Cart calculations.
+- Stock changes.
+- Checkout.
+- Order creation.
+- Payment verification.
+- Delivery eligibility.
+- Role-based access.
+- Prescription restrictions.
+- SEO metadata.
+- Sitemap generation.
+- Mobile responsiveness.
+- Accessibility.
+- Performance.
+- GitHub Actions.
+- Firebase deployment.
+- WhatsApp destination and page-specific messages.
+
+Include negative tests for manipulated prices, unauthorized access, duplicate orders, invalid discounts, restricted products, and prescription access.
+
+Do not mark an untested feature complete.
+
+Create a report of tests, results, defects, and unresolved risks.
+
+---
+
+# 13. Research, Documentation, and ZIP Archive
+
+Maintain the project in a structured directory.
+
+Include:
+
+- `README.md`
+- `docs/executive-summary.md`
+- `docs/rea-methodology.md`
+- `docs/competitor-analysis.md`
+- `docs/market-research.md`
+- `docs/business-plan.md`
+- `docs/regulatory-checklist.md`
+- `docs/technical-architecture.md`
+- `docs/database-schema.md`
+- `docs/security-model.md`
+- `docs/seo-strategy.md`
+- `docs/geo-strategy.md`
+- `docs/deployment-guide.md`
+- `docs/testing-report.md`
+- `docs/project-roadmap.md`
+- `research/competitor-matrix.csv`
+- `research/competitor-observations.csv`
+- `research/keyword-research.csv`
+- `research/product-opportunities.csv`
+- `research/supplier-research.csv`
+- `business/startup-budget.xlsx`
+- `business/unit-economics.xlsx`
+- `src/`
+- `functions/`
+- `tests/`
+- `firebase/`
+- `.github/workflows/`
+- `.env.example`
+- `.gitignore`
+
+Adjust the structure to the actual implementation.
+
+Create:
+
+`pakistan-online-medical-store-research-and-development.zip`
+
+Include the source code, research reports, spreadsheets, test reports, documentation, scripts, and setup instructions.
+
+Exclude production secrets, service-account keys, real customer data, real prescriptions, sensitive logs, and unnecessary build artifacts.
+
+Verify that the ZIP archive exists, opens successfully, and contains the expected files before reporting completion.
+
+---
+
+# 14. Execution Roadmap
+
+## Milestone 1: Existing infrastructure audit
+
+- Inspect Firebase.
+- Inspect the current live website.
+- Inspect GitHub access and repositories.
+- Verify the deployment target.
+- Back up relevant configuration.
+- Document the existing environment.
+
+## Milestone 2: Ten-competitor REA
+
+- Research all 10 listed competitors.
+- Document public features and customer journeys.
+- Build the comparison spreadsheet.
+- Record evidence and confidence levels.
+- Identify the highest-value opportunities.
+
+## Milestone 3: Market and compliance research
+
+- Investigate the Pakistani market.
+- Analyze products and suppliers.
+- Research delivery operations.
+- Build the financial model.
+- Identify regulatory requirements.
+
+## Milestone 4: Product and technical design
+
+- Define the business model.
+- Design the information architecture.
+- Create the database schema.
+- Design the original interface.
+- Define security and SEO requirements.
+
+## Milestone 5: Working MVP
+
+Build the actual storefront, catalog, search, product pages, cart, checkout validation, admin dashboard, and WhatsApp-only inquiry system.
+
+## Milestone 6: Integrations
+
+Configure approved payment and delivery integrations, authorized product data, analytics, and compliant pharmacy workflows.
+
+## Milestone 7: Testing and deployment
+
+- Test core functionality.
+- Audit security.
+- Validate SEO.
+- Connect GitHub Actions.
+- Deploy to the existing Firebase Hosting target.
+- Verify the live website.
+
+## Milestone 8: Documentation and handover
+
+- Finalize research documents.
+- Finalize spreadsheets.
+- Create and verify the ZIP archive.
+- Publish source code.
+- Document ongoing maintenance.
+
+Continue independent tasks without waiting for separate approval at each milestone. Ask for authorization only when a consequential action or genuinely missing requirement demands it.
+
+---
+
+# 15. Final Completion Report
+
+When finished, provide a concise but evidence-based report containing:
+
+1. **Live website:** [https://medicalstore.web.app/](https://medicalstore.web.app/)
+2. **GitHub repository:** exact repository URL.
+3. **Firebase status:** verified deployment and target.
+4. **GitHub Actions:** workflow and latest run status.
+5. **Competitor REA:** coverage of all 10 competitors and the research files produced.
+6. **Market research:** reports and spreadsheets created.
+7. **Implemented features:** actual working functionality.
+8. **WhatsApp compliance:** verification that all customer contact CTAs use `+923074647635` and generate contextual messages.
+9. **SEO and GEO:** implemented and validated items.
+10. **Testing:** tests run, results, and outstanding defects.
+11. **Security:** verified safeguards and remaining risks.
+12. **ZIP archive:** exact verified file location.
+13. **Regulatory readiness:** requirements confirmed and unresolved approvals.
+14. **Outstanding blockers:** specific actions required from the business owner.
+15. **Next steps:** prioritized improvements based on evidence.
+
+## FINAL EXECUTION COMMAND
+
+Start immediately.
+
+First inspect the existing Firebase and GitHub configuration. Then conduct REA on all 10 Pakistani online medical stores, create the comparison matrix, and begin building the actual application.
+
+Do not stop after research. Continue into implementation, testing, GitHub publication, Firebase deployment, and creation of the verified research and development archive.
+
+**Fixed production URL:** `https://medicalstore.web.app/`
+
+**GitHub profile:** `https://github.com/hamid-digitalmarketer`
+
+**Only customer inquiry channel:** WhatsApp `+923074647635`
+
+**Core objective:** Build an original, secure, searchable, mobile-first online medical store that learns from the strongest publicly observable features of all 10 competitors and differentiates itself through superior usability, product discovery, trust, operational reliability, and search visibility.
+
+Never fabricate research, business results, legal compliance, testing, or deployment success. Report actual progress and evidence at every milestone.
+
+Important: I have treated REA as Reverse Engineering & Analysis throughout the prompt. The agent is instructed to analyze all 10 competitors individually, produce an evidence-backed comparison matrix, and use those findings to prioritize the features of your own store—not simply copy their websites.

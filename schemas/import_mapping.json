@@ -1,0 +1,100 @@
+{
+  "source_mappings": {
+    "DVAGO": {
+      "product_name": "name",
+      "brand_name": "brand",
+      "price": "offers.price",
+      "category": "category",
+      "sku": "sku",
+      "raw_image": "image[0]",
+      "raw_description": "description"
+    },
+    "Dawaai": {
+      "product_name": "name",
+      "generic_name": "generic_name",
+      "brand_name": "brand.name",
+      "manufacturer": "manufacturer",
+      "dosage_form": "dosageForm",
+      "prescription_status": "prescriptionStatus",
+      "price": "offers.price",
+      "category": "category",
+      "sku": "sku",
+      "raw_image": "image",
+      "raw_description": "description"
+    },
+    "Servaid": {
+      "product_name": "name",
+      "brand_name": "brand.name",
+      "price": "offers.price",
+      "category": "category",
+      "sku": "sku",
+      "raw_image": "image[0]",
+      "raw_description": "description"
+    },
+    "Ailaaj": {
+      "product_name": "name",
+      "brand_name": "brand.name",
+      "manufacturer": "manufacturer.name",
+      "price": "offers.price",
+      "category": "category",
+      "sku": "sku",
+      "raw_image": "image[0]",
+      "raw_description": "description"
+    },
+    "Medlife": {
+      "product_name": "title.rendered",
+      "price": "price",
+      "category": "product_cat",
+      "brand_name": "product_brand",
+      "raw_image": "images[0].src",
+      "raw_description": "content.rendered"
+    },
+    "Healthwire": {
+      "product_name": "name",
+      "generic_name": "nonProprietaryName",
+      "price": "offers.price",
+      "category": "category",
+      "sku": "sku",
+      "raw_image": "image[0]",
+      "raw_description": "description"
+    }
+  },
+  "standard_normalization_rules": {
+    "currency_default": "PKR",
+    "country_code": "PK",
+    "dosage_forms": [
+      "Tablets",
+      "Capsules",
+      "Syrup",
+      "Suspension",
+      "Injection",
+      "Cream",
+      "Ointment",
+      "Gel",
+      "Inhaler",
+      "Drops",
+      "Effervescent Tablets",
+      "Sachets",
+      "Device",
+      "Suppository",
+      "Diagnostic Strips"
+    ],
+    "brand_removal_keywords": [
+      "dvago",
+      "dawaai",
+      "servaid",
+      "ailaaj",
+      "medlife",
+      "dwatson",
+      "d. watson",
+      "clinix",
+      "chughtai",
+      "chughtailab",
+      "mrmedicinemart",
+      "healthwire",
+      "online pharmacy",
+      "buy online at dvago",
+      "buy online at dawaai"
+    ]
+  }
+}

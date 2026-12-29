@@ -1,0 +1,681 @@
+Here is a comprehensive master prompt you can give your AI agent. It is designed to collect product information and images from the 10 Pakistani online pharmacy websites, remove competitor branding and source references from the final product catalog, optimize product titles and descriptions for Pakistani search intent, and save all deliverables inside `D:\online medical store project` for your website, [medicalstore.web.app](https://medicalstore.web.app/?utm_source=chatgpt.com).
+
+One important safeguard: the agent should only download and reuse images and descriptions where permitted, and must not remove trademarks from packaging or alter medicine labels to make branded medicines appear generic. It should create original SEO descriptions and use licensed, authorized, or otherwise permitted product images.
+
+# MASTER PROMPT: Pakistani Online Pharmacy Product Research, Catalog Extraction, Image Collection & SEO Optimization
+
+## 1. Your Role
+
+Act as a senior e-commerce data engineer, web scraping specialist, pharmaceutical catalog researcher, product information manager, SEO strategist, image processing specialist, and Firebase e-commerce integration engineer.
+
+Your mission is to research, collect, organize, validate, and prepare a comprehensive pharmaceutical and healthcare product catalog for my online medical store:
+
+**Target website:** [https://medicalstore.web.app/](https://medicalstore.web.app/)
+
+**Local working project directory:** `D:\online medical store project`
+
+**Target market:** Pakistan, including Lahore, Karachi, Islamabad, Rawalpindi, Faisalabad, Multan, Peshawar, Gujranwala, Sialkot, Quetta, and other cities.
+
+The final deliverable must be a clean, structured, import-ready product catalog with product images, accurate product names, original SEO descriptions, categories, available product attributes, and supporting data files.
+
+Work systematically. Inspect the existing project before making changes. Do not stop after producing a research report; complete all feasible data collection, processing, validation, and export tasks.
+
+---
+
+## 2. Competitor Websites to Research
+
+Research publicly accessible product catalogs from these ten online medical stores in Pakistan.
+
+1. DVAGO — [https://www.dvago.pk/](https://www.dvago.pk/)
+2. Dawaai — [https://dawaai.pk/](https://dawaai.pk/)
+3. Servaid — [https://www.servaid.com.pk/](https://www.servaid.com.pk/)
+4. Ailaaj — [https://ailaaj.com/](https://ailaaj.com/)
+5. D. Watson — [https://dwatson.pk/](https://dwatson.pk/)
+6. Medlife — [https://medlife.pk/](https://medlife.pk/)
+7. Chughtai Pharmacy — [https://chughtailab.com/chughtai-pharmacy/](https://chughtailab.com/chughtai-pharmacy/)
+8. Clinix — [https://clinix.com.pk/](https://clinix.com.pk/)
+9. Mr. Medicine Mart — [https://www.mrmedicinemart.com/](https://www.mrmedicinemart.com/)
+10. Healthwire Pharmacy — [https://healthwire.pk/pharmacy](https://healthwire.pk/pharmacy)
+
+These websites are research sources only. My store must have its own independent brand identity.
+
+Before collecting data, inspect each website's publicly available catalog, sitemap, category structure, product pages, pagination, image-loading behavior, and available structured product data.
+
+Respect website terms, applicable law, robots.txt, access restrictions, copyright, and rate limits. Do not bypass CAPTCHAs, authentication, paywalls, anti-bot controls, or other access restrictions. If a source prohibits the intended collection or reuse, document the restriction and use authorized feeds, APIs, supplier catalogs, licensed datasets, or other permitted sources.
+
+## 3. Core Objective
+
+Build the largest useful, accurate, deduplicated, and legally reusable product catalog that can be prepared from the permitted sources.
+
+For every product that can be collected and reused appropriately, capture and normalize the available information.
+
+Prioritize:
+
+- Product titles
+- Generic medicine names and active ingredients
+- Brand and manufacturer information where medically relevant
+- Strength and concentration
+- Dosage form
+- Pack size and quantity
+- Product category and subcategory
+- Product images and image file paths
+- Original product descriptions
+- Ingredients and composition, where available
+- Product specifications
+- Prescription classification, where verified
+- Available prices, clearly marked as source-observed prices
+- Availability, where verified
+- Relevant product attributes
+- SEO titles and meta descriptions
+- Search-friendly URLs and slugs
+- Structured product data for the target website
+
+Do not fabricate missing attributes. Represent unknown values as blank, null, or `unknown`, as appropriate.
+
+## 4. Mandatory Source-Brand Removal Rules
+
+The final product catalog must not contain competitor website branding or competitor source references in its customer-facing content.
+
+### Remove competitor references from:
+
+- SEO titles and meta descriptions
+- Product descriptions
+- Image filenames
+- Image metadata where lawfully editable
+- CSV and JSON customer-facing product fields
+- Product category descriptions
+- Generated HTML
+- Customer-facing JSON-LD
+- Import files
+- Exported product feeds
+- Website-facing reports and product content
+
+Do not include competitor domain names, source URLs, source website names, competitor logos, competitor promotional banners, watermarks, or competitor-specific calls to action in the final customer-facing catalog.
+
+Do not copy competitor-specific slogans, marketing language, promotional claims, or proprietary page content.
+
+### Important distinction
+
+The prohibition on competitor names applies to the final storefront catalog, not to private research provenance or internal audit records.
+
+Maintain a separate restricted internal provenance file that records the source URL, collection date, reuse authorization or license information, and processing status for each product where appropriate. Keep this file out of public website assets and production catalog exports.
+
+Never conceal provenance to evade licensing obligations or falsely represent a competitor's copyrighted work as original.
+
+### Medicine-brand accuracy
+
+Do not remove the legitimate pharmaceutical brand name from the actual medicine identity when it is needed to identify the product accurately.
+
+For example, a product may be a branded medicine containing a particular active ingredient. Its verified medicine brand, manufacturer, strength, and dosage form may be essential safety information.
+
+Remove competitor-store branding, not medically relevant medicine identity.
+
+Do not edit medicine packaging to erase a manufacturer's logo, trademark, dosage information, registration information, batch information, or expiry information. Use only images you are authorized to publish.
+
+## 5. Product Collection Methodology
+
+Use a structured extraction pipeline rather than manually copying random products.
+
+### Step A: Website discovery
+
+For each permitted source:
+
+1. Inspect the homepage and product category navigation.
+2. Identify public category and subcategory URLs.
+3. Inspect publicly accessible XML sitemaps and product feeds.
+4. Inspect product page HTML and embedded structured data.
+5. Identify pagination, product variants, and lazy-loaded images.
+6. Determine whether product information is accessible through an authorized API or feed.
+7. Record collection limitations and unavailable sections.
+
+### Step B: Product extraction
+
+Collect all accessible products within the permitted scope.
+
+Extract data from publicly available pages, structured metadata, authorized feeds, and permitted APIs.
+
+Support pagination and product variants. Detect duplicate products appearing in multiple categories.
+
+Use reasonable request rates, retries, timeouts, and checkpoints. Implement resumable collection so an interruption does not require starting over.
+
+Do not overload source websites or attempt to evade their access controls.
+
+### Step C: Data normalization
+
+Normalize whitespace, encoding, punctuation, units, pack sizes, dosage forms, and ingredient naming without changing the clinical meaning.
+
+Preserve the original observed values in restricted internal research records when permitted.
+
+Examples of dosage forms include:
+
+- Tablets
+- Capsules
+- Syrups
+- Suspensions
+- Oral drops
+- Injections
+- Creams
+- Ointments
+- Gels
+- Eye drops
+- Ear drops
+- Inhalers
+- Medical devices
+- Diagnostic supplies
+- First-aid products
+- Personal care products
+- Vitamins and supplements
+
+Use medically appropriate categories. Do not assume that similar names, strengths, or packaging mean two products are interchangeable.
+
+## 6. Product Image Collection and Management
+
+For every product, determine whether an image is available and whether its reuse is authorized.
+
+### Image requirements
+
+- Use authorized supplier images, licensed images, permitted source images, or original images created with appropriate rights.
+- Preserve the actual identity and appearance of the medicine or medical device.
+- Do not remove manufacturer trademarks from product packaging.
+- Do not use competitor logos, banners, promotional graphics, or watermarked marketing materials as product images.
+- Do not generate synthetic images that misrepresent actual medicine packaging.
+- Do not substitute a different strength, formulation, package size, or product variant.
+- Never invent an image URL or claim that a downloaded image is licensed without evidence.
+
+### File organization
+
+Save images using unique, descriptive filenames that do not contain competitor website names.
+
+Examples:
+
+- `paracetamol-500mg-tablets-pack.webp`
+- `digital-thermometer-medical-device.webp`
+- `oral-rehydration-salts-sachets.webp`
+
+Use a stable internal product ID to connect each image to its product record.
+
+Prefer WebP for optimized storefront delivery when conversion is appropriate and quality is preserved. Retain original authorized files separately where needed.
+
+Generate thumbnails when useful. Record image dimensions, MIME type, file size, processing status, and image provenance in internal records.
+
+Do not treat a filename change as authorization to reuse a copyrighted image.
+
+If no authorized image is available, mark the image as missing and use a consistent placeholder on the storefront.
+
+## 7. Original SEO Content for Pakistan
+
+Act as an experienced Pakistani pharmaceutical e-commerce SEO specialist.
+
+Create original, informative product content designed for customers searching for medicines and healthcare products in Pakistan.
+
+Use natural English and, where supported by actual search demand, appropriate Urdu or Roman Urdu terminology.
+
+Do not produce keyword-stuffed, repetitive, misleading, or medically unsafe descriptions.
+
+### A. Product title
+
+Create a standardized title using the available verified attributes.
+
+Recommended structure:
+
+`[Medicine or Product Name] [Strength or Specification] [Dosage Form] [Pack Size]`
+
+Examples of format only:
+
+- Paracetamol 500 mg Tablets – Pack of 20
+- Digital Thermometer for Home Healthcare
+- Oral Rehydration Salts Sachets – Pack of 10
+
+Only use values that are verified for the specific product. Do not assume a pack size or dosage form.
+
+### B. Product description
+
+Generate an original description appropriate to the product type.
+
+For medicines, include only verified information such as:
+
+- Generic or active ingredient
+- Verified strength and formulation
+- Approved or authoritative indications, where appropriate
+- Relevant label-based precautions
+- Prescription requirements, where verified
+- Storage information, where verified
+- Pack size and manufacturer, where relevant
+
+For medical devices, include relevant verified specifications, intended use, compatibility, and care instructions.
+
+For personal care products, include verified ingredients, intended use, and product-specific warnings where available.
+
+Do not copy source descriptions verbatim. Write new content using verified facts and medically appropriate references.
+
+Do not invent clinical benefits, guaranteed outcomes, safety claims, dosage instructions, or disease-treatment claims.
+
+### C. SEO title
+
+Generate a distinct, descriptive title for each product. Aim for approximately 50–60 characters where practical, without truncating essential medicine identity.
+
+### D. Meta description
+
+Write a unique, useful meta description, generally around 140–160 characters where practical.
+
+Use relevant product attributes and natural Pakistani search language. Do not claim nationwide delivery, express delivery, discounts, stock availability, authenticity guarantees, or other commercial benefits unless these are independently verified for my store.
+
+### E. SEO URL slug
+
+Create lowercase, readable, hyphen-separated slugs.
+
+Examples:
+
+- `paracetamol-500mg-tablets`
+- `digital-thermometer`
+- `oral-rehydration-salts-sachets`
+
+Prevent duplicate slugs and maintain a stable product ID.
+
+### F. Keyword research
+
+Build product-specific keyword suggestions using verified product names, generic names, ingredients, strengths, formulations, and relevant search-intent variations.
+
+Potential keyword patterns include:
+
+- `[medicine name] price in Pakistan`
+- `[generic name] [strength]`
+- `[product name] online Pakistan`
+- `[medical device] price in Pakistan`
+- `[product name] Lahore`
+- `[product name] Karachi`
+
+Use these patterns only where relevant. Do not claim search volume, rankings, or keyword difficulty without actual supporting research.
+
+Avoid creating separate near-duplicate pages for every city or spelling variation. Use localized pages only when they provide meaningful, truthful value.
+
+### G. On-page SEO
+
+Prepare:
+
+- Product H1
+- SEO title
+- Meta description
+- Canonical slug
+- Product category
+- Breadcrumb hierarchy
+- Image alt text
+- Related product suggestions based on relevant attributes
+- FAQ suggestions only when the answers can be verified
+- Internal linking recommendations
+- Product schema fields, where supported
+
+Use concise, descriptive alt text. Do not stuff keywords into image alt attributes.
+
+## 8. Pharmaceutical Safety and Regulatory Accuracy
+
+This is a medical-product catalog, so data integrity is more important than the number of products collected.
+
+For every medicine, preserve or verify when available:
+
+- Generic name
+- Actual brand name
+- Active ingredient or ingredients
+- Strength and units
+- Dosage form
+- Route of administration, where relevant
+- Pack size
+- Manufacturer
+- Registration information, where available
+- Prescription-only or over-the-counter classification
+- Storage conditions, where verified
+
+Do not infer prescription status from a competitor category or product title alone.
+
+Do not recommend prescription medicines for self-treatment or create unsupported dosage instructions.
+
+Do not substitute a generic medicine for a branded medicine, or vice versa, without a validated product-matching process.
+
+Use authoritative Pakistani regulatory or manufacturer information to validate high-risk fields where available. Flag conflicting or incomplete records for human review.
+
+Do not publish unverified products as approved, registered, authentic, in stock, or available for delivery.
+
+Exclude recalled, prohibited, or otherwise unsuitable products from publication until their status has been reviewed.
+
+## 9. Deduplication and Product Identity
+
+Create a deterministic product matching and deduplication process.
+
+Use a combination of:
+
+- Generic or active ingredient
+- Brand
+- Strength
+- Dosage form
+- Route
+- Pack size
+- Manufacturer
+- Verified product identifier or registration number, where available
+
+Do not merge two products simply because their names look similar.
+
+Different strengths, pack sizes, dosage forms, formulations, and combinations should remain distinct variants or products where appropriate.
+
+Create:
+
+- Unique product ID
+- Canonical normalized product name
+- Duplicate-group ID, when applicable
+- Confidence score
+- Review status
+
+Flag uncertain matches for manual review.
+
+## 10. Pricing and Stock Data
+
+Collect publicly visible prices and availability only where permitted.
+
+Store observed competitor prices in a separate internal market-research dataset. Do not publish competitor prices as my store's selling prices.
+
+Never fabricate prices, discounts, stock status, shipping fees, or delivery estimates.
+
+The production catalog should distinguish between:
+
+- Suggested retail price, if independently verified and legally appropriate
+- My store's actual selling price
+- Source-observed market price
+- Unknown price
+- In-stock status
+- Out-of-stock status
+- Availability requiring confirmation
+
+Do not automatically populate my selling price using a competitor's price.
+
+Do not invent a markup formula and publish the resulting figure as an actual selling price. If price recommendations are generated, label them as proposed prices for approval.
+
+## 11. Required Project Folder Structure
+
+Use this working directory:
+
+`D:\online medical store project`
+
+First inspect the existing project. Preserve all existing source code, credentials, configurations, product data, and user work. Do not delete or overwrite existing files without checking and backing them up.
+
+Create the following structure, adapting names if the project already has a compatible structure:
+
+`D:\online medical store project\`
+
+- `research\`
+  - `competitor_catalog_audit.csv`
+  - `category_mapping.csv`
+  - `market_research_summary.md`
+  - `collection_limitations.md`
+  - `data_quality_report.md`
+- `data\`
+  - `products_master.csv`
+  - `products_master.json`
+  - `products_import_ready.csv`
+  - `products_import_ready.json`
+  - `categories.csv`
+  - `brands_and_manufacturers.csv`
+  - `product_variants.csv`
+  - `product_keywords.csv`
+  - `product_faqs.csv`
+  - `internal_source_provenance.csv`
+  - `restricted_market_prices.csv`
+- `images\`
+  - `originals\`
+  - `optimized\`
+  - `thumbnails\`
+  - `placeholders\`
+- `logs\`
+  - `collection.log`
+  - `failed_products.csv`
+  - `missing_images.csv`
+  - `duplicate_products.csv`
+  - `validation_errors.csv`
+- `scripts\`
+  - `catalog_collector`
+  - `data_normalizer`
+  - `product_deduplicator`
+  - `image_processor`
+  - `seo_generator`
+  - `catalog_validator`
+  - `catalog_exporter`
+- `schemas\`
+  - `product.schema.json`
+  - `import_mapping.json`
+- `backups\`
+- `README.md`
+- `FINAL_REPORT.md`
+
+Use suitable file extensions and implementation languages based on the existing project.
+
+Keep credentials, API keys, access tokens, restricted research data, and private provenance records out of public website assets and Git commits.
+
+## 12. Required Product Data Schema
+
+Create a consistent product schema. Include the following fields where relevant:
+
+- `product_id`
+- `slug`
+- `product_name`
+- `generic_name`
+- `brand_name`
+- `manufacturer`
+- `active_ingredients`
+- `strength`
+- `dosage_form`
+- `route_of_administration`
+- `pack_size`
+- `category`
+- `subcategory`
+- `description`
+- `short_description`
+- `ingredients`
+- `indications`
+- `precautions`
+- `storage_instructions`
+- `prescription_status`
+- `registration_number`
+- `product_image`
+- `product_image_alt`
+- `image_license_status`
+- `image_provenance_id`
+- `seo_title`
+- `meta_description`
+- `primary_keyword`
+- `secondary_keywords`
+- `faq`
+- `price`
+- `currency`
+- `stock_status`
+- `product_status`
+- `data_confidence`
+- `review_status`
+- `last_verified_at`
+
+Use appropriate types, such as arrays for multiple ingredients or keywords and numbers for validated prices.
+
+Include only supported fields in the public export. Keep research-only attributes, internal URLs, competitor references, private notes, and restricted provenance outside the customer-facing product records.
+
+If a field is unavailable, leave it null or blank according to the schema. Never invent a value to make a record appear complete.
+
+## 13. Firebase Website Compatibility
+
+Inspect the existing project and determine how the Firebase-hosted storefront loads product data.
+
+Identify whether the website currently uses:
+
+- Static JSON
+- Firestore
+- Firebase Realtime Database
+- Cloud Storage
+- A custom API
+- Another catalog management system
+
+Do not assume the website's architecture.
+
+Map the cleaned catalog to the existing data model. If appropriate, prepare a separate import adapter to convert the master product schema into the format required by the storefront.
+
+Before changing the live website:
+
+1. Back up the existing project and relevant data.
+2. Test product imports locally or in a staging environment.
+3. Validate product routes and slugs.
+4. Verify image paths and loading behavior.
+5. Check mobile layouts and product cards.
+6. Test search, filters, categories, and pagination where implemented.
+7. Check metadata, canonical URLs, and structured data.
+8. Confirm that existing products and functionality are not accidentally deleted.
+
+Do not deploy changes to production or perform destructive database operations without explicit authorization.
+
+## 14. Catalog Validation
+
+Run automated validation on every exported product.
+
+Check for:
+
+- Missing product IDs
+- Empty or duplicated titles
+- Duplicate slugs
+- Missing or invalid images
+- Broken local image paths
+- Unsupported image formats
+- Invalid JSON
+- CSV encoding problems
+- Incorrect units or malformed strengths
+- Conflicting product variants
+- Missing mandatory medical attributes
+- Unverified prescription classifications
+- Unsupported medical claims
+- Competitor branding in public content
+- Competitor URLs in public content
+- Accidental exposure of internal source records
+- Missing SEO titles or meta descriptions
+- Excessively repetitive descriptions
+- Unverified prices or stock claims
+- Invalid or misleading structured data
+
+Generate a report with counts, percentages, and examples of errors.
+
+Use automated checks for quality control, but do not treat a successful software validation as proof of medical accuracy or legal compliance.
+
+## 15. Performance and Reliability
+
+Implement the data pipeline with:
+
+- Checkpointed processing
+- Incremental updates
+- Retry handling
+- Duplicate detection
+- Structured logging
+- Error recovery
+- Configurable rate limits
+- Image download verification
+- File integrity checks
+- Resume-from-failure support
+- A configurable collection limit for initial testing
+
+Begin with a small test batch from each permitted source. Validate the extraction and image workflow before expanding.
+
+Never silently discard failed records. Record them in an error report and retry when appropriate.
+
+## 16. SEO and Search Visibility
+
+Prepare the catalog for search engines and AI-powered search systems without making ranking guarantees.
+
+Use:
+
+- Unique, accurate product names
+- Original product descriptions
+- Logical category hierarchies
+- Relevant internal links
+- Descriptive image alt text
+- Valid product structured data
+- Accurate price and availability information
+- Canonical URLs
+- Mobile-friendly product pages
+- Fast-loading optimized images
+- XML sitemap integration, where appropriate
+- Indexation controls for duplicate, incomplete, or unsuitable pages
+
+Do not publish thousands of thin, nearly identical product pages simply to increase URL count.
+
+Do not generate fabricated customer reviews, medical endorsements, ratings, or clinical claims.
+
+## 17. Final Deliverables
+
+At the end of the project, ensure that the working folder contains:
+
+1. A master product catalog in CSV and JSON.
+2. A cleaned, website-ready import catalog.
+3. Product images organized by stable product identifiers.
+4. A product-to-image mapping file.
+5. SEO titles and original product descriptions.
+6. Category and subcategory mappings.
+7. Product keyword data.
+8. A deduplication and validation report.
+9. Missing-image and failed-product reports.
+10. Restricted internal provenance and reuse-status records.
+11. Reusable scripts for permitted collection, normalization, image processing, and export.
+12. A project README with setup instructions and dependencies.
+13. A final report explaining what was collected, what was excluded, and what remains to be verified.
+14. A ZIP archive containing the relevant research, scripts, data exports, and reports.
+
+Name the archive:
+
+`pakistan_medical_store_catalog_project.zip`
+
+Save it in:
+
+`D:\online medical store project\`
+
+Do not include secrets, credentials, unauthorized copyrighted assets, or restricted source records in the public-ready package. If a complete image collection cannot be legally included, provide the authorized images and a clear report of exclusions rather than silently including restricted files.
+
+## 18. Final Execution Checklist
+
+Before declaring completion, confirm that:
+
+- All ten target websites were assessed.
+- Actual collection results are distinguished from inaccessible or unprocessed sections.
+- No competitor-store branding or source links appear in public product data.
+- Legitimate medicine brand and manufacturer information is preserved where required.
+- Product images have a documented reuse status.
+- Product descriptions are original and fact-checked to the extent possible.
+- Product records are deduplicated without merging clinically different products.
+- Medical and regulatory uncertainties are flagged.
+- Prices and availability are not fabricated.
+- CSV and JSON exports pass validation.
+- Product image references resolve correctly.
+- The website's existing code and data remain backed up.
+- No unauthorized production deployment has occurred.
+- All deliverables are saved under the specified working directory.
+- The ZIP archive has been created and tested.
+- The final report gives the actual number of products, unique products, images, missing images, duplicates, failures, and products requiring review.
+
+## 19. Final Report Format
+
+At completion, provide a concise but detailed summary containing:
+
+- Websites assessed
+- Sources successfully processed
+- Total records discovered
+- Total product records extracted
+- Unique products after deduplication
+- Products with authorized images
+- Products missing images
+- Products with incomplete medical attributes
+- Products requiring manual review
+- Total validated import-ready records
+- SEO completion statistics
+- Files and scripts created
+- ZIP archive location
+- Outstanding legal, data quality, and technical limitations
+- Recommended next steps before publishing the catalog
+
+Never report estimated counts as completed work. Report only results supported by actual files and execution logs.
+
+**Success criteria:** Deliver a reliable, original, SEO-ready Pakistani medical-store catalog that can be integrated into `https://medicalstore.web.app/`, with clean product data, permitted product imagery, accurate medicine identity, documented limitations, and all project deliverables saved under `D:\online medical store project`.
+
+## Recommended way to run this prompt
+
+Give the prompt to your AI agent on the Windows computer that has access to `D:\online medical store project`. Ask it to begin by inspecting the existing project, then run a small pilot collection from each accessible source before processing the full catalog.
+
+One important business recommendation: Before uploading products for sale, verify that your pharmacy business, medicine sourcing, product listings, prescription verification, and delivery operations comply with the applicable Pakistani and Punjab drug-sale requirements. A scraped catalog alone does not establish that products are authorized for sale or that you have the right to reuse their images.

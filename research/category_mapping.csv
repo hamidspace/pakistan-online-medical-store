@@ -1,0 +1,13 @@
+standard_category_id,standard_category_name,target_audience,dvago_equivalent,dawaai_equivalent,servaid_equivalent,medlife_equivalent
+otc,Pain & Fever Relief,Adults & Families,Medicine > Pain Relief,Medicines > Central Nervous System > Analgesics,Shop > Medicines > Analgesics,Analgesic & Antipyretic
+rx,Prescription Medicines,Chronic & Acute Patients,Medicine > Prescription Drugs,Medicines > Prescription Drugs,Shop > Medicines > Prescription,Prescription Medicines
+diabetes,Diabetes Care & Blood Glucose,Diabetic Patients,Medicine > Diabetes Care,Medicines > Endocrine & Metabolic,Shop > Diabetes Care,Diabetes Care
+cardio,Cardiovascular & Blood Pressure,Hypertension & Cardiac Patients,Medicine > Heart & Blood Pressure,Medicines > Cardiovascular System,Shop > Cardiology,Cardiology
+gastro,Gastrointestinal & Digestive Health,Acidity & GI Patients,Medicine > Stomach & Digestion,Medicines > Alimentary Tract,Shop > Gastro Care,Gastro Care
+respiratory,Respiratory & Allergy Relief,Asthma & Allergy Patients,Medicine > Cough Cold & Allergy,Medicines > Respiratory System,Shop > Respiratory Care,Respiratory
+wellness,Vitamins & Supplements,Health Conscious Individuals,Vitamins & Nutrition,Vitamins & Supplements,Shop > Vitamins & Nutrition,Vitamins & Supplements
+dermatology,Dermatology & Skin Care,Skin Conditions & General Skincare,Skin Care & Derma,Medicines > Dermatologicals,Shop > Skin Care,Skin Care
+devices,Medical Devices & Diagnostics,Home Diagnostic & Monitoring,Medical Devices & Equipment,Diagnostic Equipment,Shop > Surgical & Devices,Medical Equipment
+baby,Mother & Baby Care,Mothers & Infants,Baby Care > Nutrition & Diapers,Baby Care,Shop > Baby Care,Baby & Child Care
+firstaid,First Aid & Antiseptics,Household & Emergency First Aid,First Aid & Antiseptics,First Aid,Shop > First Aid,First Aid
+personalcare,Personal & Oral Care,Daily Hygiene & Personal Care,Personal Care,Personal Care,Shop > Personal Care,Personal Care

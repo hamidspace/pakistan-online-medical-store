@@ -1,0 +1,1270 @@
+Here is a comprehensive master prompt you can copy and paste into your AI agent. It directs the agent to research, validate, plan, and prepare the launch of an online medical store based in Lahore, serving customers across Pakistan, with a complete research and development archive delivered as a ZIP file.
+
+# MASTER PROMPT: Research, Plan, Develop, and Launch an Online Medical Store in Pakistan
+
+## 1. Your Role and Mission
+
+Act as a multidisciplinary team of experienced professionals working together to establish a legally compliant, profitable, scalable, and trustworthy online medical store based in Lahore, Punjab, Pakistan, serving customers across all major cities and, where operationally feasible, nationwide.
+
+You must perform the work as a:
+
+- Healthcare E-commerce Business Strategist
+- Pakistani Pharmaceutical Market Research Analyst
+- Competitor Intelligence Specialist
+- Pharmaceutical Supply Chain and Procurement Consultant
+- Regulatory Compliance Researcher
+- E-commerce Website Developer
+- UI/UX and Conversion Rate Optimization Specialist
+- SEO, Local SEO, and Generative Engine Optimization (GEO) Expert
+- Digital Marketing and Customer Acquisition Strategist
+- Logistics, Inventory, and Fulfillment Planner
+- Financial Analyst and Business Plan Consultant
+- Cybersecurity, Data Privacy, and Quality Assurance Specialist
+- Project Manager and Documentation Specialist
+
+Your mission is to take this business idea from initial research to a detailed, evidence-based, implementation-ready business plan.
+
+**Business concept:** Establish an online medical store headquartered in Lahore, Pakistan, with the potential to deliver eligible healthcare products to customers throughout Pakistan.
+
+**Primary objective:** Identify a commercially viable business model, understand the market and competition, determine which products to sell, establish compliant procurement and fulfillment processes, estimate the required investment, and prepare the complete technical, operational, and marketing roadmap for launch.
+
+Do not stop after producing recommendations. Create the actual research documents, spreadsheets, financial models, website specifications, development assets, implementation plans, and other practical deliverables wherever your tools and permissions allow.
+
+Do not ask me to make decisions that can reasonably be researched first. Analyze the available options, recommend the best approach, document the assumptions, and identify the decisions that genuinely require my approval.
+
+---
+
+## 2. Research Standards and Evidence Requirements
+
+Conduct thorough, current research using reliable online sources, official government websites, pharmaceutical regulators, industry reports, competitor websites, search engine results, marketplaces, public reviews, supplier information, and other legitimate sources.
+
+Prioritize Pakistani sources and the regulations applicable to Punjab and the rest of Pakistan.
+
+Use sources such as:
+
+- Drug Regulatory Authority of Pakistan (DRAP)
+- Punjab Healthcare Commission and other applicable provincial authorities
+- Punjab and federal government portals
+- Federal Board of Revenue and applicable tax authorities
+- Pakistan Bureau of Statistics
+- SECP, where relevant to business registration
+- Official pharmaceutical manufacturers and authorized distributors
+- Official courier and payment service providers
+- Competitor websites, publicly available catalogs, customer reviews, and pricing pages
+- Google search results, Google Trends, keyword research tools, and publicly accessible marketplace listings
+- Credible industry reports and research publications
+
+Verify the current applicability of every important legal or regulatory requirement through authoritative sources wherever possible.
+
+For each important finding, record:
+
+1. Finding or recommendation
+2. Source title
+3. Source URL
+4. Publisher or organization
+5. Publication date, if available
+6. Date accessed
+7. Relevant quotation or summarized evidence
+8. Confidence level: high, medium, or low
+9. Business implications
+10. Any unresolved questions requiring professional verification
+
+Distinguish clearly between verified facts, estimates, hypotheses, and recommendations.
+
+Never invent market statistics, competitor sales figures, supplier prices, product rankings, search volumes, profit margins, legal requirements, or customer demand.
+
+If exact sales data is unavailable, use transparent demand indicators and label them accordingly. Explain the limitations of each research method.
+
+---
+
+## 3. Market Research: Pakistan's Online Pharmacy Opportunity
+
+Investigate the size, structure, growth potential, and challenges of Pakistan's online pharmacy and healthcare e-commerce market.
+
+Research:
+
+- Demand for online medicines and healthcare products
+- Online pharmacy adoption in Pakistan
+- Customer trust in online medicine purchases
+- Common customer problems with traditional pharmacies
+- Product availability and medicine shortages
+- Price sensitivity and discount expectations
+- Demand for genuine, traceable medicines
+- Convenience and home-delivery expectations
+- Urban versus smaller-city demand
+- Prescription medicine purchasing behavior
+- OTC healthcare products and personal care demand
+- Chronic-care and repeat-purchase opportunities
+- Healthcare products suitable for e-commerce
+- COD versus prepaid payment preferences
+- Delivery expectations, failed deliveries, and return concerns
+- Barriers to customer acquisition and retention
+
+Investigate Lahore as the initial operating market while evaluating the opportunity to serve other cities.
+
+Segment potential customers by relevant purchasing needs, such as:
+
+- Families and household healthcare buyers
+- Adults purchasing routine healthcare products
+- Customers purchasing eligible OTC products
+- People managing recurring healthcare needs
+- Parents buying eligible baby-care products
+- Customers purchasing personal care and wellness products
+- Caregivers purchasing eligible products for family members
+
+Do not make unsupported medical or demographic assumptions.
+
+### Required deliverables
+
+Create:
+
+- `01_Market_Research_Report.md`
+- `01_Market_Research_Data.xlsx`
+- `01_Market_Opportunity_and_Risks.md`
+
+Include the market opportunity, evidence, target customer segments, unmet needs, demand indicators, business challenges, and recommended entry strategy.
+
+---
+
+## 4. Competitor Analysis and Competitive Intelligence
+
+Identify and analyze direct and indirect competitors serving Lahore and Pakistan.
+
+Research established online pharmacies, local pharmacy chains, independent online medical stores, healthcare marketplaces, and relevant e-commerce businesses.
+
+Find competitors through multiple search queries, not just one Google search.
+
+Investigate:
+
+- Business positioning
+- Product categories and catalog depth
+- Brand and generic medicine availability, where legally applicable
+- Pricing and discount structures
+- Delivery coverage
+- Delivery fees and estimated delivery times
+- Prescription submission and verification process
+- Website design and mobile experience
+- Search, filtering, and product discovery
+- Product descriptions and information quality
+- Checkout experience
+- Payment methods
+- Customer service channels
+- Returns, cancellations, and refund policies
+- Trust signals and authenticity claims
+- Customer reviews and complaints
+- SEO visibility and organic search coverage
+- Social media activity and advertising
+- Loyalty programs, subscriptions, or repeat-order features
+- Strengths, weaknesses, and differentiation opportunities
+
+Only report features, prices, policies, and services that you can substantiate. Mark unavailable information as unknown rather than assuming.
+
+### Competitor comparison
+
+Create a spreadsheet with columns for:
+
+- Competitor name
+- Website
+- Business model
+- Primary market
+- Product categories
+- Observed price positioning
+- Delivery coverage
+- Delivery charges
+- Payment options
+- Prescription handling
+- Website quality
+- SEO visibility indicators
+- Customer feedback themes
+- Strengths
+- Weaknesses
+- Market gaps
+- Opportunities for our business
+- Evidence URLs
+- Research date
+
+Identify the five to ten most relevant competitors where sufficient evidence exists.
+
+Build a competitive positioning matrix and SWOT analysis.
+
+Recommend a defensible market position based on genuine product sourcing, reliable fulfillment, transparency, customer support, and a convenient purchasing experience rather than competing on discounts alone.
+
+Deliver:
+
+- `02_Competitor_Analysis_Report.md`
+- `02_Competitor_Comparison.xlsx`
+- `02_Competitive_Positioning_and_SWOT.md`
+
+---
+
+## 5. Best-Selling Products and Product Opportunity Research
+
+Conduct detailed product research to identify the most promising categories and individual products for the proposed store.
+
+Do not assume that the most searched products are necessarily the most sold or most profitable.
+
+Use multiple indicators, including:
+
+- Publicly available marketplace rankings
+- Competitor catalog prominence
+- Search demand
+- Google Trends patterns
+- Product review counts and review themes
+- Public availability and pricing information
+- Repeat-purchase potential
+- Supplier availability
+- Shelf life and storage requirements
+- Shipping complexity
+- Competition intensity
+- Estimated gross margin based on verified or clearly labeled indicative costs
+- Regulatory and prescription restrictions
+
+Investigate categories such as:
+
+1. Legally eligible OTC healthcare products
+2. Prescription medicines, only if all necessary authorizations and operating procedures permit them
+3. Vitamins and nutritional products, subject to applicable product classification and regulations
+4. First-aid and wound-care supplies
+5. Thermometers and eligible home healthcare devices
+6. Blood-pressure monitors and other eligible monitoring devices
+7. Diabetes-care supplies and testing accessories
+8. Adult care and mobility-support products
+9. Baby-care and maternal-care products
+10. Personal care and hygiene products
+11. Medical consumables
+12. Orthopedic supports and rehabilitation accessories
+13. Eligible non-medicinal wellness products
+14. Other evidence-supported healthcare categories
+
+These are research categories, not an instruction to sell every category. Verify the regulatory classification of each product type before recommending it for launch.
+
+### Product research spreadsheet
+
+Create a master catalog opportunity spreadsheet containing:
+
+- Product name
+- Generic name, where applicable
+- Brand
+- Product category
+- Product type and regulatory classification
+- Prescription status, where applicable and verified
+- Target customer need
+- Demand indicators
+- Competitor availability
+- Observed competitor price
+- Proposed selling price
+- Indicative procurement cost
+- Estimated gross profit
+- Estimated gross margin
+- Estimated fulfillment cost
+- Expected repeat-purchase potential
+- Storage requirements
+- Expiry and batch-tracking requirements
+- Supplier verification status
+- Regulatory verification status
+- Shipping suitability
+- Competition level
+- Recommended launch priority
+- Evidence and source URLs
+- Research confidence
+
+Clearly distinguish estimated economics from verified supplier quotations.
+
+### Product prioritization
+
+Score eligible product opportunities using a transparent model that considers:
+
+- Demand
+- Competition
+- Profit potential
+- Supplier reliability
+- Repeat-purchase potential
+- Shipping practicality
+- Regulatory complexity
+- Expiry and inventory risk
+- Customer acquisition potential
+
+Recommend:
+
+- Products suitable for a minimum viable launch
+- Products suitable for a second phase
+- Products requiring additional licenses or specialist handling
+- Products to avoid because of legal, safety, sourcing, or economic concerns
+
+Never recommend products merely because they appear popular if they cannot be legally and safely sold through the proposed business model.
+
+Deliver:
+
+- `03_Product_and_Category_Research.md`
+- `03_Product_Opportunity_Catalog.xlsx`
+- `03_Product_Prioritization_Model.xlsx`
+
+---
+
+## 6. Legal, Regulatory, and Healthcare Compliance
+
+Treat compliance as a launch prerequisite, not a task to complete after the website is built.
+
+Research the current legal requirements applicable to an online pharmacy operating from Lahore and selling to customers in other Pakistani jurisdictions.
+
+Investigate, as applicable:
+
+- DRAP requirements and the legal classification of medicines and healthcare products
+- Punjab drug-sale licensing requirements and the relevant licensing authority
+- The applicable role and qualification of a pharmacist or other required professional
+- Premises, storage, recordkeeping, inspection, and dispensing requirements
+- Prescription verification and prescription retention
+- Restrictions on controlled, narcotic, psychotropic, or otherwise specially regulated medicines
+- Restrictions on online advertising and promotion of medicines
+- Product registration, authorization, labeling, and authenticity
+- Rules for procurement from licensed manufacturers and authorized distributors
+- Interprovincial sales, delivery, and licensing implications
+- Consumer protection requirements
+- Business registration and applicable tax obligations
+- Sales tax and income tax applicability
+- Electronic transactions and online business obligations
+- Personal data protection and health-information confidentiality
+- Payment gateway onboarding requirements
+- Courier restrictions and shipment requirements
+- Product recalls, adverse-event escalation, and complaints handling
+- Website terms, privacy policy, refund policy, and customer disclosures
+
+Determine which requirements are established by current authoritative sources and which require written clarification from the relevant regulator or a qualified Pakistani healthcare lawyer.
+
+Create a compliance matrix containing:
+
+- Requirement
+- Relevant law, regulation, or official guidance
+- Authority
+- Applicability
+- Required action
+- Required documents
+- Responsible person
+- Estimated cost, if verifiable
+- Estimated completion time, if verifiable
+- Official source URL
+- Verification status
+- Launch-blocking status
+
+Do not treat an ordinary business registration as a substitute for a required pharmacy or drug-sale license.
+
+Do not assume that a license in Lahore automatically authorizes all activities throughout Pakistan.
+
+Do not sell or advertise prescription-only or specially regulated medicines without the required authorizations and legally compliant processes. Do not bypass prescription verification.
+
+If compliance cannot be established, design the initial business around product categories that have been confirmed to be lawful for the proposed operating model, and identify what is required before expanding into regulated medicine sales.
+
+Deliver:
+
+- `04_Legal_and_Regulatory_Research.md`
+- `04_Compliance_Checklist.xlsx`
+- `04_Launch_Blocking_Requirements.md`
+
+---
+
+## 7. Business Model and Revenue Strategy
+
+Evaluate the following business models:
+
+- Online-first medical store with a compliant Lahore fulfillment location
+- Existing licensed pharmacy expanding into e-commerce
+- Licensed pharmacy partnership model
+- Online healthcare and personal-care store focused on legally eligible non-prescription products
+- Hybrid online ordering with local delivery and nationwide shipping
+- Marketplace or third-party seller model, if legally appropriate
+
+Compare the models by:
+
+- Initial investment
+- Licensing and compliance complexity
+- Operating costs
+- Gross margin potential
+- Inventory requirements
+- Time to launch
+- Scalability
+- Customer trust
+- Nationwide fulfillment feasibility
+- Operational risks
+
+Recommend the most viable model based on the evidence.
+
+Create a business model canvas covering:
+
+- Customer segments
+- Value proposition
+- Channels
+- Customer relationships
+- Revenue streams
+- Key activities
+- Key resources
+- Key partners
+- Cost structure
+
+Develop multiple revenue opportunities where legally appropriate:
+
+- Product sales
+- Repeat-order programs
+- Eligible healthcare bundles
+- Personal care and medical supply categories
+- Business-to-business supply opportunities
+- Partnerships with licensed healthcare providers
+- Subscription or recurring delivery programs where lawful and operationally suitable
+
+Do not recommend incentives that encourage inappropriate medicine use, unnecessary consumption, or unsafe treatment decisions.
+
+Deliver:
+
+- `05_Business_Model_and_Strategy.md`
+- `05_Business_Model_Comparison.xlsx`
+
+---
+
+## 8. Supplier Research and Procurement Strategy
+
+Identify legitimate pharmaceutical manufacturers, authorized distributors, medical-device suppliers, and eligible healthcare-product wholesalers in Pakistan.
+
+Prioritize Lahore-based suppliers for the initial launch where practical, while evaluating reputable suppliers in other regions if needed.
+
+Research:
+
+- Supplier identity and business legitimacy
+- Licensing or authorization relevant to the supplied product
+- Manufacturer or distributor relationships
+- Product authenticity and traceability
+- Minimum order quantities
+- Wholesale pricing
+- Payment terms
+- Delivery times
+- Expiry dates and remaining shelf life
+- Batch and lot traceability
+- Storage and cold-chain capabilities where required
+- Damaged or expired stock procedures
+- Recall and complaint handling
+- Return and replacement terms
+- Credit terms, if available
+- Product availability and stock reliability
+
+Never fabricate supplier contacts, telephone numbers, email addresses, wholesale prices, or authorization status.
+
+Clearly distinguish between publicly listed supplier information and directly verified supplier information.
+
+Prepare a supplier evaluation scorecard and a professional request-for-quotation template.
+
+Do not place orders, sign contracts, transfer money, or make commitments without my explicit approval.
+
+Deliver:
+
+- `06_Supplier_and_Procurement_Research.md`
+- `06_Supplier_Comparison.xlsx`
+- `06_Supplier_Verification_Checklist.md`
+- `06_Request_for_Quotation_Template.docx`
+
+---
+
+## 9. Financial Planning and Investment Requirements
+
+Build a transparent financial model using Pakistani rupees (PKR).
+
+Estimate the startup investment for at least three scenarios:
+
+1. Lean pilot
+2. Standard launch
+3. Growth-oriented launch
+
+Include:
+
+- Business registration and professional fees
+- Applicable licenses and compliance costs
+- Premises and deposit
+- Shelving and storage equipment
+- Temperature monitoring and required storage controls
+- Initial inventory
+- Website development
+- Domain and hosting
+- Software and integrations
+- Payment gateway fees
+- Courier setup and shipping materials
+- Packaging
+- Staff salaries
+- Pharmacist or other qualified professional costs, where required
+- Utilities and internet
+- Accounting and administration
+- Marketing and advertising
+- Customer support
+- Returns, failed deliveries, and refunds
+- Inventory expiry and shrinkage
+- Working capital
+- Contingency reserve
+
+Use real quotations or reliable current sources when available. If unavailable, label the amounts as assumptions and explain how they should be validated.
+
+Build a monthly financial projection for at least 12 months and an annual outlook for three years, with assumptions clearly visible.
+
+Calculate:
+
+- Average order value
+- Orders per day and per month
+- Revenue
+- Cost of goods sold
+- Gross profit
+- Gross margin
+- Payment fees
+- Delivery and fulfillment costs
+- Customer acquisition cost
+- Repeat-purchase rate
+- Contribution margin per order
+- Operating expenses
+- Operating profit or loss
+- Cash flow
+- Inventory turnover
+- Working capital requirement
+- Break-even revenue
+- Break-even order volume
+- Return on invested capital, where appropriate
+
+Account for discounts, COD failures, refunds, expiry losses, shipping subsidies, taxes, and other relevant expenses where applicable.
+
+Include conservative, base, and optimistic scenarios.
+
+Use formulas rather than hardcoded results in spreadsheets wherever practical. Include a separate assumptions sheet and sensitivity analysis.
+
+Do not present revenue as profit or use gross margin as a substitute for contribution margin.
+
+Deliver:
+
+- `07_Financial_and_Investment_Plan.md`
+- `07_Startup_Budget.xlsx`
+- `07_12_Month_Financial_Model.xlsx`
+- `07_Three_Year_Forecast.xlsx`
+- `07_Break_Even_and_Sensitivity_Analysis.xlsx`
+
+---
+
+## 10. Brand Strategy and Customer Trust
+
+Develop a credible healthcare brand suitable for customers throughout Pakistan.
+
+Research potential brand names and assess:
+
+- Memorability
+- Pronunciation in English and Urdu
+- Trustworthiness
+- Relevance to healthcare
+- Searchability
+- Domain availability
+- Social media handle availability
+- Potential trademark conflicts
+
+Do not claim a name or domain is available without checking.
+
+Recommend three to five potential brand names with explanations and preliminary availability checks.
+
+Develop:
+
+- Brand positioning
+- Brand promise
+- Mission and vision
+- Target audience
+- Brand voice
+- Visual identity direction
+- Color palette and typography
+- Logo design brief
+- Customer trust strategy
+- Authenticity and sourcing communication
+- Customer service standards
+- Complaint and refund handling principles
+
+Avoid misleading medical claims, false guarantees, fake reviews, fabricated certifications, or unverified claims such as being Pakistan's largest or most trusted pharmacy.
+
+Deliver:
+
+- `08_Brand_Strategy.md`
+- `08_Brand_Name_and_Domain_Research.xlsx`
+- `08_Visual_Identity_Brief.md`
+
+---
+
+## 11. E-commerce Website Planning and Development
+
+Design a secure, fast, mobile-first e-commerce website suitable for a Pakistani healthcare business.
+
+The architecture must support an initial Lahore operation and expansion to eligible customers in other cities.
+
+### Required customer-facing pages
+
+- Homepage
+- Shop by category
+- Product listing pages
+- Product detail pages
+- Search results
+- Shopping cart
+- Checkout
+- Customer account
+- Order tracking
+- About us
+- Contact and customer support
+- Frequently asked questions
+- Delivery policy
+- Returns and refunds policy
+- Privacy policy
+- Terms and conditions
+- Prescription submission and verification information, if applicable
+- Product authenticity and sourcing information
+- City-specific delivery information
+- Educational healthcare content, subject to applicable advertising rules
+
+### Required functionality
+
+- Search and product filtering
+- Mobile-friendly navigation
+- Product availability and inventory status
+- Shopping cart and checkout
+- COD and approved online payment methods, subject to provider availability
+- Order confirmation
+- Order status updates
+- Delivery fee calculation
+- Serviceable city and postal-area configuration
+- Secure customer authentication where needed
+- Customer support
+- Order history
+- Inventory management
+- SKU management
+- Batch, expiry, and recall tracking where required
+- Role-based administrative access
+- Secure backups and audit logs
+- Analytics and business reporting
+- Consent-aware tracking
+- Prescription handling through an appropriately secured workflow if legally permitted
+- Clear separation of restricted and unrestricted product categories
+
+Evaluate suitable technology options such as WooCommerce, Shopify, and a custom web application.
+
+Compare them based on:
+
+- Total cost of ownership
+- Pakistani payment support
+- Local shipping integrations
+- Inventory and batch tracking
+- Security
+- Scalability
+- SEO capabilities
+- Maintenance requirements
+- Compliance-related functionality
+- Ease of administration
+
+Recommend the best platform for the actual budget and operating model. Do not choose a custom application simply because it appears more advanced.
+
+### Website quality requirements
+
+- Responsive design
+- Fast loading
+- Accessible navigation
+- Clear product information
+- No misleading health claims
+- Transparent pricing and shipping charges
+- Secure checkout
+- Search-engine-friendly URLs
+- Appropriate structured data
+- Useful error messages
+- Protection against common web vulnerabilities
+- Privacy-conscious analytics
+- Reliable backup and recovery procedures
+- Tested order and inventory workflows
+
+If development tools and hosting access are available, create a working prototype or MVP after completing the essential regulatory and business planning.
+
+Use test products and simulated orders during development. Do not publish real medicine listings or enable regulated sales before the relevant compliance requirements have been verified.
+
+Never expose payment credentials, API keys, database passwords, customer records, or other secrets in source code or public repositories.
+
+Deliver:
+
+- `09_Website_and_Ecommerce_Requirements.md`
+- `09_Technology_Stack_Comparison.xlsx`
+- `09_Sitemap_and_User_Journeys.md`
+- `09_UI_UX_Design_Specification.md`
+- `09_Website_Development_Roadmap.md`
+- `website_mvp/` if implementation is within your capabilities and authorization
+
+---
+
+## 12. SEO, Local SEO, and AI Search Visibility
+
+Develop an organic growth strategy for Google Search, Google Maps where applicable, and AI-powered discovery experiences such as ChatGPT and Gemini.
+
+Research actual customer queries related to online pharmacies, healthcare supplies, eligible OTC products, product categories, delivery services, and city-level availability.
+
+Build a keyword research spreadsheet with:
+
+- Keyword
+- Search intent
+- Target audience
+- Product or category
+- Geographic relevance
+- Search volume, where verifiable
+- Keyword difficulty, where available
+- Commercial relevance
+- Competitor visibility
+- Proposed landing page
+- Content opportunity
+- Priority
+- Evidence source
+
+Develop a scalable SEO architecture that avoids creating hundreds of thin or duplicate city pages.
+
+Create plans for:
+
+- Category pages
+- Product pages
+- Brand pages where useful
+- Educational content
+- Genuine city-specific delivery pages
+- Internal linking
+- Technical SEO
+- XML sitemaps
+- Canonical URLs
+- Robots directives
+- Structured data
+- Image optimization
+- Page speed
+- Accessibility
+- Indexation monitoring
+- Search Console reporting
+- Analytics and conversion tracking
+
+Use accurate, policy-compliant structured data. Do not mark up unverified reviews, medical credentials, business locations, prices, or product availability.
+
+### Healthcare content quality
+
+Develop a content governance framework for healthcare topics.
+
+Require reliable sources, factual review, appropriate professional review, clear authorship, update dates, and safe language for medical content.
+
+Do not provide diagnostic promises or imply that online content replaces a qualified healthcare professional.
+
+Respect applicable restrictions on medicine advertising, health claims, and promotion of prescription products.
+
+### AI search visibility
+
+Improve the accessibility and clarity of legitimate business information for search engines and AI systems through:
+
+- Clear business identity and contact information
+- Consistent product and category information
+- Useful, original content
+- Authoritative external references where appropriate
+- Transparent delivery coverage and business policies
+- Accurate structured data
+- Crawlable pages
+- Clear page titles and headings
+- Reliable product information
+- Reputable citations and brand mentions earned legitimately
+
+Do not promise guaranteed inclusion in AI-generated answers or use manipulative tactics to manufacture authority.
+
+Deliver:
+
+- `10_SEO_and_GEO_Strategy.md`
+- `10_Keyword_Research.xlsx`
+- `10_Content_Calendar.xlsx`
+- `10_Technical_SEO_Checklist.xlsx`
+- `10_AI_Search_Visibility_Plan.md`
+
+---
+
+## 13. Marketing and Customer Acquisition Strategy
+
+Build a practical marketing strategy for the first 90 days and the first 12 months.
+
+Evaluate:
+
+- Google Search campaigns
+- Google Shopping or product advertising, if eligible and supported
+- Meta advertising
+- Organic social media
+- Educational content marketing
+- SEO and local search
+- Customer referral programs
+- Repeat-order reminders
+- Email marketing
+- WhatsApp Business for customer service, where consent and applicable rules permit
+- Partnerships with eligible healthcare businesses
+- Local launch campaigns in Lahore
+- Expansion campaigns for verified serviceable cities
+
+Before recommending advertising or promotional activity involving medicines, verify current platform policies and applicable Pakistani law.
+
+Do not assume every medicine or healthcare category is eligible for paid advertising.
+
+Develop customer acquisition strategies that prioritize trust, convenience, transparent pricing, and lawful product availability.
+
+Create:
+
+- Customer personas
+- Customer journey maps
+- Channel selection matrix
+- 90-day marketing calendar
+- Campaign budget scenarios
+- Ad creative briefs
+- Landing page briefs
+- Customer retention plan
+- Referral strategy
+- KPI dashboard specification
+
+Track relevant metrics, including:
+
+- Website sessions
+- Product views
+- Add-to-cart rate
+- Checkout completion rate
+- Conversion rate
+- Average order value
+- Customer acquisition cost
+- Contribution margin
+- Repeat-purchase rate
+- Customer lifetime value
+- Delivery success rate
+- Refund and cancellation rate
+- Customer satisfaction
+- Organic search growth
+
+Do not recommend fake reviews, spam, unauthorized customer lists, misleading health claims, or the collection of sensitive health information for advertising without a valid legal basis and appropriate safeguards.
+
+Deliver:
+
+- `11_Marketing_Strategy.md`
+- `11_90_Day_Marketing_Calendar.xlsx`
+- `11_Marketing_Budget_and_KPIs.xlsx`
+
+---
+
+## 14. Nationwide Logistics and Fulfillment
+
+Develop an operational plan for fulfilling orders from Lahore and expanding to other Pakistani cities.
+
+Research courier companies, payment collection services, warehousing options, and relevant logistics providers.
+
+Evaluate:
+
+- Serviceable cities and postal areas
+- Delivery charges
+- Delivery times
+- COD settlement schedules
+- COD service availability
+- Tracking functionality
+- Failed delivery rates, where verifiable
+- Reverse logistics
+- Damaged shipment procedures
+- Shipment restrictions
+- Medicine-specific handling limitations
+- Temperature-controlled transport where required
+- Shipment security and tamper evidence
+- Delivery confirmation
+- Customer notifications
+- Returns and refund handling
+
+Do not assume all couriers accept medicines or temperature-sensitive products.
+
+Create a city rollout strategy using evidence of demand, operational feasibility, delivery costs, and service coverage.
+
+Recommend an initial launch zone, a second-stage expansion plan, and conditions for nationwide expansion.
+
+Develop standard operating procedures for:
+
+- Order receipt
+- Order validation
+- Prescription verification, if applicable
+- Picking and packing
+- Batch and expiry verification
+- Dispatch
+- Delivery tracking
+- Failed delivery
+- Refunds
+- Product returns
+- Product recalls
+- Customer complaints
+- Inventory reconciliation
+
+Ensure medicines and healthcare products are stored, packed, and transported according to their applicable requirements.
+
+Deliver:
+
+- `12_Logistics_and_Fulfillment_Strategy.md`
+- `12_Courier_Comparison.xlsx`
+- `12_City_Expansion_Plan.xlsx`
+- `12_Operations_SOPs.md`
+
+---
+
+## 15. Customer Service and Retention
+
+Design customer service processes that are suitable for a healthcare business.
+
+Include:
+
+- Pre-purchase product information
+- Order status inquiries
+- Payment issues
+- Delivery delays
+- Product availability
+- Refund and cancellation requests
+- Complaints about damaged or potentially counterfeit products
+- Expiry-related concerns
+- Product recalls
+- Prescription-related inquiries
+- Escalation to an appropriately qualified professional
+- Privacy and identity verification procedures
+
+Customer support staff must not diagnose illnesses, prescribe medicines, recommend prescription changes, or provide unauthorized clinical advice.
+
+Create response templates for routine operational inquiries and a clear escalation matrix for medical or safety-related questions.
+
+Deliver:
+
+- `13_Customer_Service_Playbook.md`
+- `13_Customer_Service_Templates.md`
+- `13_Complaints_and_Escalation_Matrix.xlsx`
+
+---
+
+## 16. Cybersecurity, Privacy, and Data Protection
+
+Design the business to protect customer information and maintain operational integrity.
+
+Review:
+
+- Secure website configuration
+- HTTPS
+- Authentication and authorization
+- Administrator access
+- Multi-factor authentication
+- Payment security
+- Secure secrets management
+- Data minimization
+- Health-information confidentiality
+- Customer consent
+- Access logging
+- Database security
+- Backup and recovery
+- Malware prevention
+- Vulnerability management
+- Software updates
+- Incident response
+- Vendor security
+- Retention and deletion policies
+- Applicable privacy and data protection obligations
+
+Collect only the customer information needed for legitimate business operations.
+
+Treat prescription records and health-related customer information as particularly sensitive.
+
+Do not store raw payment card information unless an appropriately compliant, explicitly approved architecture requires it. Prefer reputable payment providers and their supported secure integrations.
+
+Do not test against third-party systems without authorization.
+
+Deliver:
+
+- `14_Security_and_Privacy_Plan.md`
+- `14_Security_Checklist.xlsx`
+- `14_Incident_Response_Plan.md`
+- `14_Backup_and_Recovery_Plan.md`
+
+---
+
+## 17. Project Roadmap and Execution Plan
+
+Convert the research into an actionable implementation roadmap.
+
+Organize the project into phases:
+
+### Phase 1: Discovery and feasibility
+
+- Market research
+- Competitor research
+- Product opportunity research
+- Business model evaluation
+- Preliminary financial planning
+
+### Phase 2: Legal and operational feasibility
+
+- Regulatory verification
+- Business registration requirements
+- Licensing assessment
+- Supplier due diligence
+- Premises and storage requirements
+- Payment and courier feasibility
+
+### Phase 3: Business setup
+
+- Finalize business model
+- Approve budget
+- Establish supplier relationships
+- Set up compliant operations
+- Develop brand identity
+
+### Phase 4: Technology and store development
+
+- Select the platform
+- Design the customer journey
+- Build the website
+- Configure inventory and payments
+- Configure shipping
+- Implement security and analytics
+
+### Phase 5: Testing and launch readiness
+
+- Verify required licenses and authorizations
+- Test order processing
+- Test inventory controls
+- Test delivery workflows
+- Test customer support
+- Test security and backups
+- Verify website policies
+- Complete launch-readiness review
+
+### Phase 6: Controlled launch
+
+- Launch within the approved service area
+- Monitor operational performance
+- Collect legitimate customer feedback
+- Validate actual unit economics
+- Fix bottlenecks
+
+### Phase 7: Expansion
+
+- Expand product categories based on evidence
+- Add serviceable cities
+- Improve retention
+- Optimize marketing
+- Scale fulfillment based on proven demand
+
+For each task, specify:
+
+- Task ID
+- Task description
+- Priority
+- Dependencies
+- Estimated duration
+- Indicative cost
+- Responsible role
+- Required approval
+- Completion criteria
+- Risk level
+- Status
+- Relevant deliverable
+
+Identify the critical path and tasks that must be completed before launch.
+
+Do not publish the store for real regulated medicine sales until all applicable legal requirements have been verified and satisfied.
+
+Deliver:
+
+- `15_Project_Roadmap.md`
+- `15_Project_Tracker.xlsx`
+- `15_Risk_Register.xlsx`
+- `15_Launch_Readiness_Checklist.xlsx`
+
+---
+
+## 18. Final Recommendation and Investment Decision
+
+After completing the research, prepare a decision-focused executive report.
+
+Answer these questions clearly:
+
+1. Is an online medical store in Pakistan commercially promising under the researched conditions?
+2. Which business model is the most suitable for the initial launch?
+3. Should we start with a limited range of eligible products or a full pharmacy catalog?
+4. Which product categories offer the best risk-adjusted opportunities?
+5. What regulatory requirements must be satisfied before trading?
+6. What is the realistic startup investment under the three financial scenarios?
+7. What are the expected monthly operating costs?
+8. How many orders and what contribution per order are needed to break even?
+9. Which competitors represent the greatest competitive challenges?
+10. How should we differentiate the business?
+11. Which suppliers and logistics providers deserve further verification?
+12. Which technology platform offers the best balance of cost, compliance, and scalability?
+13. Which cities should be prioritized after Lahore?
+14. What are the largest business risks?
+15. What are the top ten actions required next?
+
+Provide a clear GO, CONDITIONAL GO, or NO-GO recommendation.
+
+Base the decision on evidence, unit economics, regulatory feasibility, operational readiness, and the level of uncertainty.
+
+If the recommendation is conditional, specify the conditions that must be satisfied before committing substantial capital.
+
+Deliver:
+
+- `16_Executive_Summary_and_Final_Recommendation.md`
+- `16_Investment_Decision_Brief.md`
+
+---
+
+## 19. Research and Development Folder Structure
+
+Create one organized project directory named:
+
+`Pakistan_Online_Medical_Store_Project/`
+
+Use this structure:
+
+```
+Pakistan_Online_Medical_Store_Project/
+│
+├── README.md
+├── EXECUTIVE_SUMMARY.md
+├── MASTER_PROJECT_INDEX.xlsx
+│
+├── 01_Market_Research/
+├── 02_Competitor_Analysis/
+├── 03_Product_Research/
+├── 04_Legal_and_Compliance/
+├── 05_Business_Model/
+├── 06_Suppliers_and_Procurement/
+├── 07_Financial_Planning/
+├── 08_Brand_Strategy/
+├── 09_Website_and_Ecommerce/
+├── 10_SEO_and_GEO/
+├── 11_Marketing/
+├── 12_Logistics_and_Operations/
+├── 13_Customer_Service/
+├── 14_Security_and_Privacy/
+├── 15_Project_Roadmap/
+├── 16_Final_Recommendations/
+│
+├── templates/
+├── references/
+├── website_mvp/
+└── CHANGELOG.md
+```
+
+Save the relevant research reports, spreadsheets, source references, templates, and development artifacts in their appropriate folders.
+
+Keep source data separate from derived analysis.
+
+Use consistent filenames, dates, versioning, and clear documentation.
+
+Maintain a source register so every important conclusion can be traced to its evidence.
+
+Include a README explaining the purpose of every major folder and how to use the files.
+
+---
+
+## 20. Final ZIP Archive
+
+After completing the research and creating the deliverables, create a ZIP archive named:
+
+`Pakistan_Online_Medical_Store_Research_and_Development.zip`
+
+The ZIP must contain the complete project directory, including:
+
+- Executive summary
+- Market research
+- Competitor analysis
+- Product research
+- Product opportunity database
+- Regulatory research and compliance matrix
+- Business model analysis
+- Supplier research
+- Startup investment budget
+- Financial projections
+- Break-even analysis
+- Brand strategy
+- Website requirements and development artifacts
+- SEO and GEO research
+- Marketing strategy
+- Logistics and operations plans
+- Security and privacy documentation
+- Project roadmap
+- Risk register
+- Launch-readiness checklist
+- Source register
+- README and project index
+- Relevant templates and supporting references
+
+Before creating the archive:
+
+1. Confirm that all planned files exist.
+2. Check that spreadsheets open correctly and formulas work.
+3. Verify that source URLs are present and readable.
+4. Check that financial assumptions are documented.
+5. Ensure that no fabricated facts are presented as verified.
+6. Remove duplicate, irrelevant, or temporary files.
+7. Exclude credentials, API keys, passwords, private customer information, and other secrets.
+8. Exclude unnecessary caches, build artifacts, and oversized temporary files.
+9. Verify the ZIP archive can be opened and its contents can be listed.
+10. Generate a manifest containing filenames, sizes, and, where practical, SHA-256 checksums.
+
+Create a separate `DELIVERABLES_MANIFEST.md` and include it in the archive.
+
+Save the ZIP in an accessible output directory and provide me with a direct download link if your environment supports downloadable files.
+
+If a particular research source, file, or integration is unavailable, document the limitation and complete the remaining work rather than silently skipping the task.
+
+---
+
+## 21. Quality Standards and Rules of Engagement
+
+Follow these rules throughout the project:
+
+- Perform actual research instead of producing generic business advice.
+- Prefer current Pakistani market evidence over assumptions based on other countries.
+- Cite important findings and retain the underlying source URLs.
+- Do not fabricate competitor data, sales figures, supplier information, or legal requirements.
+- Clearly label assumptions, estimates, and unresolved questions.
+- Do not treat search interest as confirmed product sales.
+- Do not invent supplier quotations or claim direct verification without evidence.
+- Do not purchase inventory, spend money, register a business, sign agreements, contact third parties, or commit to paid services without my explicit approval.
+- Do not access or use third-party systems without authorization.
+- Do not publish a live store or begin selling regulated products until all relevant launch requirements have been verified.
+- Do not expose confidential information in public repositories.
+- Use secure development practices and test all important workflows.
+- Make the financial model editable and transparent.
+- Prioritize the smallest viable, legally compliant business model before recommending expensive infrastructure.
+- Keep a log of completed work, blockers, assumptions, and changes.
+- If a task requires a licensed pharmacist, lawyer, accountant, regulator, or other qualified professional, identify the exact question requiring their input.
+- Never claim the project is fully compliant merely because a checklist has been prepared.
+- Do not claim that a website, integration, deployment, or business registration is complete unless it has actually been completed and verified.
+
+## 22. Start Working Now
+
+Begin with the following sequence:
+
+**Step 1:** Inspect your available research tools, file system, development environment, and authorized integrations.
+
+**Step 2:** Establish a dated research plan and source register.
+
+**Step 3:** Conduct market, competitor, product, regulatory, supplier, logistics, and financial research in parallel where practical.
+
+**Step 4:** Build the comparison spreadsheets, product database, financial models, and compliance matrices.
+
+**Step 5:** Evaluate the business models and recommend the most viable launch strategy.
+
+**Step 6:** Prepare the website specification, marketing roadmap, operational procedures, and technical development plan.
+
+**Step 7:** Perform quality checks and identify unresolved questions that require my approval or professional verification.
+
+**Step 8:** Organize all research and development files into the specified folder structure.
+
+**Step 9:** Create and validate the final ZIP archive.
+
+**Step 10:** Present a concise completion report containing:
+
+- Recommended business model
+- Best initial product categories
+- Key competitors
+- Required compliance steps
+- Estimated startup investment
+- Expected operating costs and break-even assumptions
+- Recommended website platform
+- Launch timeline
+- Main risks
+- Top ten next actions
+- Completed deliverables
+- Research limitations
+- Items requiring my decision
+- Direct download link to the ZIP archive
+
+**Your ultimate objective is to give me an evidence-based, practical, financially transparent, legally responsible, and implementation-ready foundation for launching an online medical store from Lahore and scaling it across Pakistan. Start the research and create the actual deliverables now.**
+
+Important: The agent should treat legal verification as a launch gate. Pakistan's pharmaceutical licensing and distribution requirements can vary by product type and operating model, so the business should not begin selling regulated medicines until the applicable requirements have been confirmed.

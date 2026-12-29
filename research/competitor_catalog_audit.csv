@@ -1,0 +1,11 @@
+﻿competitor,audit_url,audit_date,status_code,final_url,content_type,response_time_s,error,accessible,robots_txt,robots_rules_count,crawl_delay_s,sitemap,anti_bot_indicators
+DVAGO,https://www.dvago.pk/,2026-10-23 14:03:41,200,https://www.dvago.pk/,text/html; charset=utf-8,1.08,,YES,PRESENT,13,,FOUND https://dvago.pk/sitemap.xml,none_detected
+Dawaai,https://dawaai.pk/,2026-10-23 14:03:43,200,https://dawaai.pk/,text/html; charset=UTF-8,1.03,,YES,PRESENT,38,,FOUND https://dawaai.pk/sitemap.xml,none_detected
+Servaid,https://www.servaid.com.pk/,2026-10-23 14:03:45,200,https://www.servaid.com.pk/,text/html,0.67,,YES,PRESENT,7,,FOUND https://www.servaid.com.pk/sitemap-pages.xml,none_detected
+Ailaaj,https://ailaaj.com/,2026-10-23 14:03:47,200,https://ailaaj.com/,text/html; charset=utf-8,1.07,,YES,PRESENT,16,,FOUND https://ailaaj.com/sitemap_index.xml,none_detected
+D. Watson,https://dwatson.pk/,2026-10-23 14:03:49,200,https://dwatson.pk/,text/html; charset=UTF-8,1.2,,YES,PRESENT,39,5.0,FOUND https://dwatson.pk/media/sitemap.xml,captcha
+Medlife,https://medlife.pk/,2026-10-23 14:03:53,200,https://medlife.pk/,text/html; charset=UTF-8,2.41,,YES,PRESENT,9,,FOUND https://medlife.pk/sitemap_index.xml,none_detected
+Chughtai Pharmacy,https://chughtailab.com/chughtai-pharmacy/,2026-10-23 14:03:59,200,https://chughtailab.com/chughtai-pharmacy/,text/html; charset=UTF-8,1.93,,YES,PRESENT,68,,FOUND https://chughtailab.com/sitemap_index.xml,cloudflare
+Clinix,https://clinix.com.pk/,2026-10-23 14:04:02,200,https://clinix.com.pk/,text/html; charset=UTF-8,0.9,,YES,PRESENT,2,,NOT_FOUND,cloudflare
+Mr. Medicine Mart,https://www.mrmedicinemart.com/,2026-10-23 14:04:07,200,https://www.mrmedicinemart.com/,text/html; charset=utf-8,1.44,,YES,PRESENT,70,,FOUND https://www.mrmedicinemart.com/sitemap.xml,none_detected
+Healthwire Pharmacy,https://healthwire.pk/pharmacy,2026-10-23 14:04:12,200,https://healthwire.pk/pharmacy,text/html; charset=utf-8,0.83,,YES,PRESENT,18,,FOUND https://healthwire.pk/sitemap.xml,cloudflare

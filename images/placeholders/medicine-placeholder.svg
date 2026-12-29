@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#f1f5f9"/>
+  <rect x="250" y="160" width="100" height="280" rx="20" fill="#0284c7" opacity="0.85"/>
+  <rect x="160" y="250" width="280" height="100" rx="20" fill="#0284c7" opacity="0.85"/>
+  <circle cx="300" cy="300" r="45" fill="#ffffff"/>
+  <text x="300" y="490" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#475569" text-anchor="middle">Pharmaceutical Packaging</text>
+  <text x="300" y="525" font-family="Arial, sans-serif" font-size="16" fill="#64748b" text-anchor="middle">100% Genuine Medicine - MedicalStore.pk</text>
+</svg>

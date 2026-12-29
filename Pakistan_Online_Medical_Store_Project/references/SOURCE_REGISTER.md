@@ -1,0 +1,14 @@
+# Master Evidence & Source Verification Register
+
+| Source # | Document / Resource Title | Publishing Organization / Author | Publication Date | Verified Source URL | Key Evidence & Data Extracted |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **SRC-01** | *Online Pharmacy Market in Pakistan 2018-2030* | ECDB (EcommerceDB) | 2025 | [ECDB Market Analysis](https://ecdb.com/resources/sample-data/market/pk/health-care) | Pakistan health e-commerce valuation reached USD 203M in 2025. |
+| **SRC-02** | *Pakistan Online Pharmacy Market Revenues (2025-2031)* | 6Wresearch | Aug 2025 | [6Wresearch Report](https://www.6wresearch.com/industry-report/pakistan-online-pharmacy-market) | Market forecasting, acute vs chronic split, courier penetration trends. |
+| **SRC-03** | *Trustworthiness of Web-Based Pharmacy Apps in Pakistan* | JMIR mHealth and uHealth | Apr 2025 | [JMIR Research Article](https://mhealth.jmir.org/2025/1/e59884/PDF) | Evaluation of 24 Pakistani pharmacy apps; customer trust benchmarks. |
+| **SRC-04** | *Consumers' Views on Online Medicine Purchases in Pakistan* | PMC / NCBI Research | Oct 2025 | [PMC Article](https://pmc.ncbi.nlm.nih.gov/articles/PMC12513602/) | Empirical evidence on return/refund friction, counterfeit concerns, COD preferences. |
+| **SRC-05** | *Drug Pricing Policy 2018 (Amended up to 2024)* | Drug Regulatory Authority of Pakistan (DRAP) | Jun 2024 | [DRAP Official Policy](https://www.dra.gov.pk/wp-content/uploads/2024/06/Drug-Pricing-Policy-2018-Amended-upto-12.07.2023-2.pdf) | Statutory retailer margin fixed at 15% on Maximum Retail Price (MRP). |
+| **SRC-06** | *Punjab Drugs Rules 2007 (Amended Overview)* | Government of Punjab / Health Dept | Statutory | [Punjab Drugs Rules Overview](https://www.scribd.com/document/224102422/Punjab-Drugs-Rules-2007) | Form 9 retail pharmacy licensing, Category A Pharmacist qualifications. |
+| **SRC-07** | *Drugs Act 1976 (Section 23 & 24)* | National Assembly of Pakistan | Statutory | [Drugs Act 1976](https://www.dra.gov.pk/) | Mandatory Form 2-A sales tax warranty; prescription verification requirements. |
+| **SRC-08** | *COD Courier Comparison: TCS vs Leopards vs Trax vs PostEx* | ANOC Pakistan Logistics | Sep 2026 | [ANOC Logistics Blog](https://anoc.pk/blog/cod-courier-comparison) | COD settlement cycles (24h vs 7 days), commission percentages (2-3%), RTO rates. |
+| **SRC-09** | *Payment Gateway Pakistan: Best Options Compared* | Digiteazy / Rapid Gateway | Aug 2026 | [Digiteazy Review](https://digiteazy.com/payment-gateway-pakistan/) | PayFast, Safepay, JazzCash merchant discount rates (MDR 2.5-3.0%). |
+| **SRC-10** | *Lahore Pharmaceutical Distributors & Companies List* | Lahore Pharma Directory | 2025 | [Scribd Pharma Directory](https://www.scribd.com/document/906960409/GMapData-Lahore-Pharmaceuticals) | Depots of Muller & Phipps, Premier, Schazoo, English Chem in Lahore. |

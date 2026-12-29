@@ -1,0 +1,14 @@
+Metric,Average Prescription Order,Chronic Refill Order,Diagnostic Device Order,Combined Weighted Average,Benchmark Reference
+Average Order Value (AOV),PKR 1850,PKR 3200,PKR 6500,PKR 2780,DVAGO & Dawaai Industry Report 2026
+Cost of Goods Sold (COGS),PKR 1572 (85%),PKR 2656 (83%),PKR 4875 (75%),PKR 2251 (81%),Authorized Manufacturer Wholesale Rates
+Gross Profit per Order,PKR 278 (15%),PKR 544 (17%),PKR 1625 (25%),PKR 529 (19%),Blended Gross Margin
+Delivery Fee Collected,PKR 150,PKR 0 (Free > 2500),PKR 0 (Free > 2500),PKR 65,Tiered Free Delivery Structure
+Direct Rider Delivery Cost,PKR 180,PKR 180,PKR 220,PKR 185,In-house motorbike fuel & rider dispatch
+Thermal Cold-Chain Packaging,PKR 35,PKR 45,PKR 25,PKR 35,Insulated silver bubble pouch + gel ice pack
+Payment Gateway / COD Fee,PKR 28,PKR 48,PKR 98,PKR 42,Cash-handling cost (1.5%) / Digital gateway
+Customer Acquisition Cost (CAC),PKR 350,PKR 80 (Repeat),PKR 450,PKR 210,Blended organic SEO & WhatsApp referral
+Contribution Margin 1 (Pre-CAC),PKR 185 (10%),PKR 271 (8.5%),PKR 1282 (19.7%),PKR 332 (11.9%),Order Contribution Margin
+Customer Lifetime Orders,4.8 Orders/Year,11.2 Orders/Year,1.6 Orders/Year,6.4 Orders/Year,12-Month Cohort Retention
+Annual Customer Lifetime Value (LTV),PKR 888,PKR 3035,PKR 2051,PKR 2124,Net Customer Lifetime Value
+LTV to CAC Ratio,2.54x,37.9x (Referral),4.55x,10.1x (Healthtech Industry Gold Standard is > 3.0x),Strong Unit Economics
+Monthly Break-Even Order Volume,2350 Orders,1580 Orders,720 Orders,1942 Orders/Month (~65 orders/day),Achievable within Month 5 in Lahore

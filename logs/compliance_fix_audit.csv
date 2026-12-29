@@ -1,0 +1,68 @@
+﻿product_id,generic_name_after,registration_after,price_after,changes
+MED-PAN-001,Paracetamol + Caffeine,,490,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-PAN-002,Paracetamol,,115,generic_name->fact;ingredients->fact;dosage_form Tablets->Suspension;registration->pending;price->source_observed_market;stock->unverified
+MED-PAN-003,Paracetamol,,728,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-DIS,Aspirin (Acetylsalicylic Acid),,280,generic_name->fact;ingredients->fact;dosage_form Tablets->Soluble Tablets;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-PON,Mefenamic Acid,,680,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-NUB,Paracetamol + Orphenadrine,,1120,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-SYN,Naproxen Sodium,,420,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-BRU,Ibuprofen,,123.5,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-BRU-TAB,Ibuprofen,,310,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-AUG,Amoxicillin + Clavulanic Acid,,273.6,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-FLA,Metronidazole,,820,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-FLA-SYP,Metronidazole,,140,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-AZO,Azithromycin,,580,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-CIP,Ciprofloxacin,,349,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-KLA,Clarithromycin,,1280,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-LEF,Levofloxacin,,490,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-QUI,Levofloxacin,,460,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-GLU,Metformin Hydrochloride,,285,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-GLU-1000,Metformin Hydrochloride,,340,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-GET,Glimepiride,,315,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-JAN,Sitagliptin,,2650,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-GAL,Vildagliptin + Metformin,,2100,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-LAN,Insulin Glargine,,5400,generic_name->fact;ingredients->fact;dosage_form Injection Pen->Injection (pre-filled pen);route Oral->Subcutaneous;registration->pending;price->source_observed_market;stock->unverified
+MED-DEV-ACC,Blood Glucose Meter (Device),,1840,generic_name->fact;ingredients->unverified;registration->pending;price->source_observed_market;stock->unverified
+MED-DEV-ACC-STR,Blood Glucose Test Strips,,2999,generic_name->fact;ingredients->unverified;route Oral->Diagnostic / External;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-LIP,Atorvastatin,,395,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-CON,Bisoprolol,,280,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-NOR,Amlodipine,,620,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-SOF,Amlodipine,,310,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-ANG,Isosorbide Dinitrate,,240,generic_name->fact;ingredients->fact;dosage_form Tablets->Sublingual Tablets;route Oral->Sublingual;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-ATO,Atorvastatin,,350,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-ALD,Methyldopa,,1538,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-RIS-20,Omeprazole,,360,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-RIS-40,Omeprazole,,540,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-GAV,Sodium Alginate + Potassium Bicarbonate,,260,generic_name->fact;ingredients->fact;dosage_form Tablets->Oral Suspension;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-HYD,Compound Expectorant (cough syrup),,145,generic_name->fact;ingredients->unverified;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-MOT,Domperidone,,195,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-PUL,Compound Cough Syrup,,70.2,generic_name->fact;ingredients->unverified;registration->pending;price->source_observed_market;stock->unverified
+MED-NAT-ISP,Psyllium Husk (Plantago Ovata),,385,generic_name->fact;ingredients->fact;dosage_form Husk->Husk (powder);registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-ARI,Paracetamol + Pseudoephedrine,,890,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-RIG,Loratadine,,140,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-FEX,Fexofenadine,,270,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-VEN,Salbutamol,,170,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-RX-PUL-INH,Budesonide,,1450,generic_name->fact;ingredients->fact;dosage_form Inhaler->Inhaler (powder);registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-SUR,B-Complex + Vitamin C,,365,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-SUR-Z,Zinc + B-Complex,,420,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-CAC,Vitamin C + Calcium,,465,generic_name->fact;ingredients->fact;dosage_form Tablets->Effervescent Tablets;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-NEU,Vitamin B1 + B6 + B12,,980,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-EVI,Vitamin E,,275,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-SAN,Iron + Folic Acid + Multivitamin,,880,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-NUT-CEN,Multivitamin (gummies),,1450,generic_name->fact;ingredients->unverified;registration->pending;price->source_observed_market;stock->unverified
+MED-DER-BET,Betamethasone + Neomycin,,125,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-DER-POL,Polymyxin B + Bacitracin,,95,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-DER-DERM,Clobetasol Propionate,,165,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-DER-HYD,Hydrocortisone + Clotrimazole,,180,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-DER-COS,Standard Formulation,,2655,generic_name->UNVERIFIED;ingredients->unverified;registration->pending;price->source_observed_market;stock->unverified
+MED-DEV-OMR-BP,Digital Blood Pressure Monitor (Device),,14850,generic_name->fact;ingredients->unverified;dosage_form Tablets->Device;route Oral->Diagnostic / External;registration->pending;price->source_observed_market;stock->unverified
+MED-DEV-BEU,Compressed Air Nebulizer (Device),,8900,generic_name->fact;ingredients->unverified;dosage_form Tablets->Device;route Oral->Diagnostic / External;registration->pending;price->source_observed_market;stock->unverified
+MED-DEV-FLA-WRI,Elastic Wrist Support (Orthopedic),,2100,generic_name->fact;ingredients->unverified;route Diagnostic / External->External;registration->pending;price->source_observed_market;stock->unverified
+MED-BAB-PAM,Baby Diaper (Personal Care),,1050,generic_name->fact;ingredients->unverified;dosage_form Device->Diaper;route Diagnostic / External->External;registration->pending;price->source_observed_market;stock->unverified
+MED-BAB-MEI,Lactose-Free Infant Formula,,2495,generic_name->fact;ingredients->unverified;dosage_form Tablets->Powder;registration->pending;price->source_observed_market;stock->unverified
+MED-BAB-CAN,Baby Pants Diaper (Personal Care),,4039,generic_name->fact;ingredients->unverified;dosage_form Device->Diaper;route Diagnostic / External->External;registration->pending;price->source_observed_market;stock->unverified
+MED-BAB-DIG,Simethicone,,237.5,generic_name->fact;ingredients->fact;dosage_form Drops->Oral Drops;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-DET,Chloroxylenol,,720,generic_name->fact;ingredients->fact;dosage_form Tablets->Liquid;route Oral->Topical;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-PYO,Povidone Iodine,,160,generic_name->fact;ingredients->fact;dosage_form Tablets->Solution;route Oral->Topical;registration->pending;price->source_observed_market;stock->unverified
+MED-OTC-VOL,Diclofenac Diethylamine,,340,generic_name->fact;ingredients->fact;registration->pending;price->source_observed_market;stock->unverified
+MED-PER-SEN,Desensitizing Toothpaste,,490,generic_name->fact;ingredients->unverified;dosage_form Gel->Toothpaste;registration->pending;price->source_observed_market;stock->unverified

@@ -1,0 +1,187 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "PakistanOnlineMedicalStoreProduct",
+  "description": "Standardized schema for Pakistani online medical store pharmaceutical and healthcare catalog products.",
+  "type": "object",
+  "required": [
+    "product_id",
+    "slug",
+    "product_name",
+    "brand_name",
+    "manufacturer",
+    "dosage_form",
+    "pack_size",
+    "category",
+    "description",
+    "product_image",
+    "price",
+    "currency",
+    "stock_status"
+  ],
+  "properties": {
+    "product_id": {
+      "type": "string",
+      "description": "Unique stable identifier for the product (e.g., MED-PAN-001)"
+    },
+    "slug": {
+      "type": "string",
+      "description": "URL-friendly slug (e.g., panadol-extra-tablets-100s)"
+    },
+    "product_name": {
+      "type": "string",
+      "description": "Full formal product name including strength and form"
+    },
+    "generic_name": {
+      "type": "string",
+      "description": "Generic active pharmaceutical ingredient(s) name"
+    },
+    "brand_name": {
+      "type": "string",
+      "description": "Pharmaceutical brand name (e.g. Panadol, Glucophage)"
+    },
+    "manufacturer": {
+      "type": "string",
+      "description": "Licensed pharmaceutical manufacturer or marketer"
+    },
+    "active_ingredients": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "List of active chemical compounds/ingredients"
+    },
+    "strength": {
+      "type": "string",
+      "description": "Dosage strength (e.g., 500mg, 40mg, 100 IU/ml)"
+    },
+    "dosage_form": {
+      "type": "string",
+      "description": "Standardized dosage form (Tablets, Capsules, Syrup, Inhaler, Gel, Cream, Drops, Device)"
+    },
+    "route_of_administration": {
+      "type": "string",
+      "description": "Oral, Topical, Inhalation, Sublingual, Subcutaneous, Diagnostic"
+    },
+    "pack_size": {
+      "type": "string",
+      "description": "Packaging size (e.g., 100 Tablets, 120ml Bottle, 50 Strips)"
+    },
+    "category": {
+      "type": "string",
+      "description": "Primary high-level category"
+    },
+    "subcategory": {
+      "type": "string",
+      "description": "Secondary therapeutic or product subcategory"
+    },
+    "description": {
+      "type": "string",
+      "description": "Original SEO-optimized product description for Pakistani market"
+    },
+    "short_description": {
+      "type": "string",
+      "description": "Brief summary description (1-2 sentences)"
+    },
+    "ingredients": {
+      "type": "string",
+      "description": "Detailed ingredient composition"
+    },
+    "indications": {
+      "type": "string",
+      "description": "Approved therapeutic uses and clinical indications"
+    },
+    "precautions": {
+      "type": "string",
+      "description": "Safety precautions, contraindications, and warnings"
+    },
+    "storage_instructions": {
+      "type": "string",
+      "description": "Temperature and storage instructions (e.g., Below 25°C, Cold chain)"
+    },
+    "prescription_status": {
+      "type": "string",
+      "enum": ["Rx Required", "OTC", "Diagnostic Device", "Personal Care"],
+      "description": "Prescription requirement status under DRAP rules"
+    },
+    "registration_number": {
+      "type": "string",
+      "description": "DRAP drug registration or device enrollment number"
+    },
+    "product_image": {
+      "type": "string",
+      "description": "Relative path to customer-facing packshot image"
+    },
+    "product_image_alt": {
+      "type": "string",
+      "description": "Descriptive alt text for accessibility and image SEO"
+    },
+    "image_license_status": {
+      "type": "string",
+      "description": "Licensing or permission classification (e.g., Authorized Manufacturer Packshot)"
+    },
+    "image_provenance_id": {
+      "type": "string",
+      "description": "Internal tracking key linking to internal source records"
+    },
+    "seo_title": {
+      "type": "string",
+      "description": "Original SEO title (50-60 characters)"
+    },
+    "meta_description": {
+      "type": "string",
+      "description": "Original meta description (140-160 characters)"
+    },
+    "primary_keyword": {
+      "type": "string",
+      "description": "Target primary Pakistani search keyword"
+    },
+    "secondary_keywords": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Related secondary search queries in Pakistan"
+    },
+    "faq": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "question": { "type": "string" },
+          "answer": { "type": "string" }
+        },
+        "required": ["question", "answer"]
+      },
+      "description": "Frequently asked questions for FAQ schema and patient info"
+    },
+    "price": {
+      "type": "number",
+      "description": "Standard retail price in PKR"
+    },
+    "currency": {
+      "type": "string",
+      "default": "PKR",
+      "description": "Currency code (PKR)"
+    },
+    "stock_status": {
+      "type": "string",
+      "enum": ["InStock", "OutOfStock", "PreOrder"],
+      "description": "Stock availability status"
+    },
+    "product_status": {
+      "type": "string",
+      "enum": ["active", "archived", "pending_review"],
+      "description": "Catalog publication status"
+    },
+    "data_confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "unverified"],
+      "description": "Data completeness and clinical verification level"
+    },
+    "review_status": {
+      "type": "string",
+      "enum": ["verified", "pending_pharmacist_review", "flagged"],
+      "description": "Clinical pharmacy review status"
+    },
+    "last_verified_at": {
+      "type": "string",
+      "description": "ISO 8601 date timestamp of last verification"
+    }
+  }
+}

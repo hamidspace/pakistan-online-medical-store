@@ -1,0 +1,18 @@
+Category,Line Item,Estimated Initial Cost (PKR),Monthly Recurring Cost (PKR),Notes & Vendor Sourcing
+Licensing & Legal,Punjab DHA Form-9 Retail Drug License & Stamp,350000,0,District Health Authority Lahore statutory fee & inspections
+Licensing & Legal,SECP Company Registration & NTN/FBR,85000,0,Private Limited Company incorporation & sales tax registration
+Facility & Setup,Central Dark-Store Warehouse Lease (Gulberg/Model Town),450000,150000,Advance deposit + first month rent (1,500 sq ft climate controlled)
+Facility & Setup,HVAC & 10kVA Backup Solar/Inverter Generator,850000,35000,Essential 24/7 cold-chain power redundancy in Lahore
+Facility & Setup,Medical Refrigeration Units (2-8°C Insulins),320000,12000,Haier Biomedical / Dawlance certified pharmaceutical refrigerators
+Initial Inventory,Fast-Moving Prescription Pharmaceuticals,2500000,0,Direct from GSK, Abbott, Getz, Martin Dow authorized distributors
+Initial Inventory,Medical Devices & Diagnostics (Accu-Chek/Omron/Beurer),1200000,0,Roche Diagnostics & Omron official Pakistan importers
+Initial Inventory,Vitamins, Mother & Baby, Antiseptics,850000,0,High-margin OTC essentials from Haleon, P&G, Reckitt
+Technology,Firebase Hosting, Cloud Functions & Firestore DB,25000,8000,Serverless scalable infrastructure (Google Cloud Platform)
+Technology,Domain, SSL, WhatsApp Business API Platform,45000,15000,Cloud messaging integration & enterprise WhatsApp gateway
+Logistics,Initial Delivery Fleet (3x Fuel-Efficient Motorbikes),660000,0,Honda CD-70 fleet for hyper-local 2-hour Lahore delivery
+Packaging,Insulated Cold-Chain Pouches & Tamper-Evident Bags,180000,45000,High-density thermal bubble insulation + ice gel packs
+Staffing,Category-A Registered Pharmacist (Pharm-D),0,110000,Full-time supervising clinical pharmacist on premises
+Staffing,Dispatch Riders & Warehouse Packing Associates (3 Persons),0,120000,Fixed base salary + per-order delivery incentive
+Marketing,Local SEO, Google Ads & WhatsApp Direct Lead Gen,300000,150000,Targeted Geo-targeted digital campaigns across Lahore
+Contingency,Unforeseen Operational Working Capital Buffer,500000,0,Emergency cash reserve
+TOTAL,Comprehensive Seed Capital & Setup,8315000,645000,"Total initial capital required: PKR 8.31M (~$29,800 USD)"
