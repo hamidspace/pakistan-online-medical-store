@@ -22,7 +22,7 @@
 - **Live Firebase Production Storefront:** [https://medicalstore.web.app/](https://medicalstore.web.app/)
 - **Firebase Project Console:** [https://console.firebase.google.com/project/my-1st-web-app-ef52d/overview](https://console.firebase.google.com/project/my-1st-web-app-ef52d/overview)
 - **Firebase Hosting Dashboard:** [https://console.firebase.google.com/project/my-1st-web-app-ef52d/hosting/sites/medicalstore](https://console.firebase.google.com/project/my-1st-web-app-ef52d/hosting/sites/medicalstore)
-- **GitHub Profile:** [https://github.com/hamid-digitalmarketer](https://github.com/hamid-digitalmarketer)
+- **GitHub Profile:** [https://github.com/hamidspace](https://github.com/hamidspace)
 - **Exclusive Customer Inquiry Channel:** WhatsApp `+923074647635` (`https://wa.me/923074647635?text=...`)
 
 ---
